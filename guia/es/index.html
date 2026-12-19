@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Consultoria Evolução — vende el diagnóstico y enseña al equipo a hacerse cargo</title>
+<meta name="description" content="Atiende a tus clientes con IA sin tener que construirlo todo ni quedarte de guardia. Vende el diagnóstico de las 4 puertas, entrega el plan en hasta 1 hora y capacita al equipo.">
+<meta property="og:title" content="Deja de construirlo todo. Vende el diagnóstico.">
+<meta property="og:description" content="Diagnóstico de las 4 puertas, formulario, paquete, oferta, frases y contrato listos para usar. Gratis en inema.club.">
+<meta property="og:image" content="https://inematds.github.io/consultoria-evolucao/guia/assets/banner-es.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/consultoria-evolucao/guia/">
+<link rel="alternate" hreflang="en" href="https://inematds.github.io/consultoria-evolucao/guia/en/">
+<link rel="alternate" hreflang="es" href="https://inematds.github.io/consultoria-evolucao/guia/es/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
+    --txt:#e9e9ee; --mut:#9a9aa6;
+    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
+    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
+    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    color-scheme:dark;
+  }
+  body.light{
+    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
+    --txt:#1a1a22; --mut:#5b5b68;
+    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
+    --dica:#FEF9C3; --dica-b:#EAB308;
+    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
+    color-scheme:light;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+  body{margin:0;background:var(--bg);color:var(--txt);font:400 17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
+  p{margin:0}
+  a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
+  svg{flex:none}
+  code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  .col{max-width:760px}
+  .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  /* barra do topo */
+  .topo{border-bottom:1px solid var(--line)}
+  .topo .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;min-height:48px}
+  .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
+  .marca{display:inline-flex;align-items:center;gap:7px}
+  .marca .logo{color:var(--amb-t)}
+  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
+  .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
+  .lang{display:inline-flex;gap:2px}
+  .lang a{color:var(--mut);padding:.35em .55em;border-radius:6px}
+  .lang a.on{color:var(--txt);background:var(--bg2)}
+
+  /* TOPO */
+  .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"top f2" "bot f1";column-gap:44px;row-gap:26px;align-items:start;padding-top:40px;padding-bottom:56px}
+  .h-top{grid-area:top}.h-bot{grid-area:bot;align-self:start}
+  .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
+  .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
+  .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
+  .manchete .l{display:block;text-wrap:balance}
+  .manchete em{font-style:normal;color:var(--amb-t)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
+  .cta{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
+  body.light a.btn{text-decoration:none}
+  .btn svg{width:18px;height:18px}
+  .btn.ghost{background:transparent;color:var(--txt);border-color:var(--line);font-weight:600}
+  .btn:hover{filter:brightness(1.07)} .btn.ghost:hover{border-color:var(--mut);filter:none}
+  .fatos{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:8px;font-size:.97rem}
+  .fatos li{display:flex;gap:10px;align-items:flex-start}
+  .fatos svg{width:18px;height:18px;margin-top:.22em}
+  .hero .f1,.hero .f2{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35);align-self:start}
+  .hero .f2{grid-area:f2}.hero .f1{grid-area:f1}
+  .hero .f1 img,.hero .f2 img{display:block;width:100%;height:auto}
+  .hero .f1 img{aspect-ratio:16/9;object-fit:cover}
+
+  /* seções */
+  section{padding:68px 0;border-top:1px solid var(--line)}
+  h2{font-size:clamp(1.6rem,3.5vw,2.3rem);font-weight:800;text-wrap:balance}
+  .sub{color:var(--mut);margin-top:12px;max-width:40em}
+  .kicker{font:800 clamp(1.35rem,2.6vw,1.75rem)/1.1 Sora,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--amb-t);margin-bottom:14px;padding-bottom:12px;border-bottom:3px solid var(--fill);display:inline-block}
+  .frase{font-size:clamp(1.1rem,1.6vw,1.25rem);line-height:1.6}
+  .tres-j{margin:16px 0;padding-left:1.2em;display:grid;gap:8px;font-size:1.05rem}
+  .tres-j b{color:var(--amb-t)}
+  .mut{color:var(--mut);font-size:.97rem}
+  .analogia{margin-top:22px;background:var(--dica);border:1px solid var(--line);border-left:4px solid var(--dica-b);border-radius:10px;padding:14px 18px;max-width:52em}
+  .analogia b{font-family:Sora,sans-serif;font-weight:600}
+  .largo{margin:28px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+  .largo img{display:block;width:100%;height:auto}
+  .largo.topo-sec{margin:0}
+  .risco{border:0;border-top:1px solid var(--line);margin:44px 0 40px}
+
+  /* o que é: as duas letras */
+  .gemeas{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px;max-width:640px}
+  .gemea{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;text-align:center}
+  .gemea.f{border-color:var(--bad);background:var(--badbg)}
+  .gemea .letra{font:700 4.2rem/1.1 "JetBrains Mono",monospace}
+  .gemea .cod{font:700 1rem "JetBrains Mono",monospace;margin-top:6px}
+  .gemea .rot{font:600 .78rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin-top:6px}
+  .gemea.f .rot{color:var(--bad)}
+  .exemplo{display:inline-block;font:700 .72rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;background:var(--fill);color:var(--tinta);border-radius:999px;padding:.25em .7em;margin-left:.4em;vertical-align:middle}
+
+  /* públicos */
+  .publicos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+  .pub{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+  .quem-img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block}
+  .pub h3{font-size:1.15rem;font-weight:800;margin:16px 18px 8px}
+  .pub p{margin:0 18px;color:var(--mut);font-size:.97rem}
+  .pub .usa{margin:auto 18px 18px;padding-top:12px;color:var(--txt);font-size:.9rem}
+  .pub .usa b{color:var(--amb-t)}
+
+  /* passos */
+  .passos{margin-top:34px;display:grid;gap:16px;max-width:860px}
+  .passo{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+  .passo header{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+  .n{flex:none;width:46px;height:46px;border-radius:12px;background:var(--fill);color:var(--tinta);font:800 1.4rem/46px Sora,sans-serif;text-align:center}
+  .passo h3{font-size:clamp(1.2rem,2.2vw,1.45rem);font-weight:800}
+  .quem{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;align-items:start;padding:11px 0;border-top:1px solid var(--line)}
+  .tag{display:inline-block;justify-self:start;margin-top:.15em;font:600 .75rem/1 Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:.5em .65em;border-radius:6px;border:1px solid var(--dash);color:var(--txt);white-space:nowrap}
+  .tag.prog{background:var(--fill);border-color:var(--fill);color:var(--tinta)}
+  .tag.ia{background:var(--txt);border-color:var(--txt);color:var(--bg)}
+  .porque{border-top:1px solid var(--line);padding-top:12px;color:var(--mut);font-size:.97rem}
+  .porque span{font:600 .75rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--txt);margin-right:.6em}
+
+  /* as 3 respostas: faixa com animação à esquerda */
+  .jeitos-l{display:grid;gap:40px;margin-top:32px}
+  .jeito-l{display:grid;grid-template-columns:400px minmax(0,1fr);gap:32px;align-items:start;padding-bottom:40px;border-bottom:1px solid var(--line)}
+  .jl-txt{display:flex;flex-direction:column;gap:12px}
+  .jl-txt .num{font:600 .8rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+  .jl-txt h3{font-size:1.5rem;font-weight:800}
+  .jl-txt .bom{font-weight:600}
+  .jl-txt .analogia{margin-top:4px}
+  .chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+  .chips li{font:600 .78rem Inter,sans-serif;padding:.35em .6em;border-radius:6px;border:1px solid var(--dash)}
+  .scan{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:12px 14px 16px}
+  .scan .ctl{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px;font:600 .78rem Sora,sans-serif;color:var(--mut)}
+  .scan .ctl button{background:transparent;border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:.25em .7em;font:600 .78rem Sora,sans-serif;cursor:pointer}
+  .scan .lbl{font:600 .72rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin:10px 0 6px}
+  .letras{display:flex;flex-wrap:wrap;gap:3px}
+  .lt{position:relative;display:flex;flex-direction:column;align-items:center;min-width:26px}
+  .lt .c{display:block;width:100%;text-align:center;font:700 1.35rem/1.6 "JetBrains Mono",monospace;border:1px solid var(--line);border-radius:6px;background:var(--card);transition:background .25s,border-color .25s,color .25s}
+  .lt .r{font:600 .62rem/1.2 Sora,sans-serif;color:var(--bad);margin-top:4px;min-height:1.6em;text-align:center;opacity:0;transition:opacity .25s;white-space:nowrap}
+  .lt.cur .c{border-color:var(--amb)}
+  .lt.ok .c{color:var(--txt)}
+  .lt.imp .c{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+  .lt.imp .r{opacity:1}
+  .lt.esp .c{border-color:var(--amb);border-style:dashed}
+  .lt.esp .r{opacity:1;color:var(--mut)}
+  .verdade{font:700 1.05rem "JetBrains Mono",monospace;min-height:1.6em;overflow-wrap:anywhere;opacity:0;transition:opacity .3s}
+  .veredito{margin-top:12px;border-radius:10px;padding:10px 12px;font:700 .95rem Sora,sans-serif;opacity:0;transition:opacity .3s;border:1px solid var(--line)}
+  .veredito.s{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+  .veredito.a{border-color:var(--amb);border-style:dashed}
+  .veredito.k{border-color:var(--ok);color:var(--ok)}
+  .scan.fim .verdade,.scan.fim .veredito{opacity:1}
+  .tabela-wrap{overflow-x:auto;margin-top:48px;border:1px solid var(--line);border-radius:14px}
+  .tabela{border-collapse:collapse;width:100%;min-width:620px;font-size:.95rem}
+  .tabela th,.tabela td{padding:12px 14px;border-top:1px solid var(--line);text-align:left;vertical-align:top}
+  .tabela thead th{border-top:none;font:800 .95rem Sora,sans-serif;background:var(--bg2)}
+  .tabela tbody th{font-weight:600;white-space:nowrap}
+
+  /* questões */
+  .questao{margin-top:36px;padding-top:28px;border-top:1px dashed var(--line)}
+  .questao:first-of-type{border-top:none;padding-top:0}
+  .q-tit{display:flex;align-items:center;gap:14px;font-size:clamp(1.3rem,2.6vw,1.7rem);font-weight:800}
+  .q-tit span{flex:none;width:42px;height:42px;border-radius:12px;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.2rem}
+  .duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+  .bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}
+  .bloco h3{font-size:1.15rem;font-weight:800;margin-bottom:8px}
+  .bloco p + p{margin-top:12px}
+  .medido{border-left:3px solid var(--fill);padding-left:12px;font-weight:500}
+  .msgs{display:grid;gap:10px;margin-top:6px}
+  .msg{background:#1f2c33;color:#e9edef;border-radius:14px 14px 14px 4px;padding:12px 14px;font-size:.97rem;max-width:30em}
+  .msg u{color:#53bdeb;text-decoration:underline}
+  .lista{list-style:none;margin:0;padding:0}
+  .lista li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
+  .lista li:first-child{border-top:none}
+  .lista svg{width:18px;height:18px;margin-top:.28em;color:var(--mut)}
+  .lista.sim svg{color:var(--txt)}
+  .lista strong{font-weight:600;display:block}
+  .lista span{color:var(--mut);font-size:.97rem}
+
+  /* começar */
+  .tres{list-style:none;counter-reset:c;margin:28px 0 0;padding:0;display:grid;gap:12px}
+  .tres li{counter-increment:c;display:grid;grid-template-columns:34px minmax(0,1fr);gap:14px;align-items:start}
+  .tres li::before{content:counter(c);width:34px;height:34px;border-radius:10px;border:1px solid var(--dash);font:800 1rem/32px Sora,sans-serif;text-align:center}
+  .tres p{padding-top:.2em}
+  .pedido{margin-top:26px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
+  .pedido-barra{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;padding:12px 14px 12px 18px;border-bottom:1px solid var(--line)}
+  .pedido-barra p{font-size:.95rem;color:var(--mut)}
+  .pedido-barra .btn{min-height:44px;padding:.5em 1.05em}
+  .pedido pre{margin:0;padding:18px;font:400 .9rem/1.65 ui-monospace,"SF Mono",Menlo,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--txt)}
+  .cartoes3{display:grid;grid-template-columns:1fr;gap:12px;margin-top:22px}
+  .cartoes3 h3{font-size:1.05rem;margin-bottom:6px}
+
+  /* vídeos */
+  .video16{margin-top:26px;position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#000;max-width:860px}
+  .video16 iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .videos{display:grid;grid-template-columns:repeat(2,minmax(0,260px));gap:16px;margin-top:26px}
+  .short{margin:0}
+  .short a{position:relative;display:block;aspect-ratio:9/16;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--bg2)}
+  .short img{width:100%;height:100%;object-fit:cover;display:block}
+  .short .play{position:absolute;inset:0;margin:auto;width:64px;height:64px;border-radius:50%;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.4rem}
+  .short figcaption{margin-top:10px;font:600 .95rem Sora,sans-serif}
+
+  /* medido */
+  .numeros{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}
+  .numero{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:8px}
+  .numero b{font:800 2.1rem/1 Sora,sans-serif;color:var(--amb-t)}
+  .numero span{color:var(--mut);font-size:.93rem}
+
+  /* perguntas */
+  .faq{margin-top:26px;border-top:1px solid var(--line)}
+  .faq details{border-bottom:1px solid var(--line)}
+  .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:17px 2px;font:600 1.05rem/1.35 Sora,sans-serif}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";flex:none;font:400 1.5rem/1 Inter,sans-serif;color:var(--mut)}
+  .faq details[open] summary::after{content:"\2212"}
+  .faq details p{padding:0 2px 18px;color:var(--mut);max-width:42em}
+
+  .fecho{text-align:center}
+  .fecho h2{max-width:20em;margin:0 auto}
+  .fecho p{margin:16px auto 0;max-width:30em;font-size:1.1rem}
+  .fecho .cta{justify-content:center;margin-top:22px}
+  .tresv{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;margin-top:20px;font-size:.95rem}
+
+  footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--mut);font-size:.9rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
+  footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+  footer a{color:var(--mut)}
+  footer a.inema{color:var(--sky)}
+  .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
+
+  @media (max-width:900px){
+    .hero .wrap{grid-template-columns:1fr;grid-template-areas:"top" "bot" "f2" "f1";gap:28px;padding-top:34px;padding-bottom:48px}
+    .publicos{grid-template-columns:1fr}
+    .jeito-l{grid-template-columns:1fr}
+    .duas{grid-template-columns:1fr}
+    .numeros{grid-template-columns:1fr 1fr}
+    .menu{display:none}
+    section{padding:52px 0}
+  }
+  @media (max-width:480px){
+    .wrap{padding:0 16px}
+    .manchete{font-size:clamp(1.6rem,6.4vw,2.2rem)}
+    .cta .btn{flex:1 1 auto}
+    .passo,.bloco{padding:18px}
+    .quem{grid-template-columns:1fr;gap:7px}
+    .n{width:40px;height:40px;line-height:40px;font-size:1.2rem}
+    .videos{grid-template-columns:1fr 1fr;gap:12px}
+    .numeros{grid-template-columns:1fr}
+    .pedido-barra .btn{width:100%}
+    .gemea .letra{font-size:3.2rem}
+    .lt{min-width:22px}
+    .lt .c{font-size:1.1rem}
+  }
+  @media (max-width:640px){
+    .tabela-wrap{position:relative;background:linear-gradient(to left,rgba(250,204,21,.18),transparent 28px) right/28px 100% no-repeat}
+    .tabela-wrap::before{content:"\2194";position:sticky;left:0;display:block;text-align:right;padding:6px 10px 0;color:var(--amb-t);font:700 1rem Sora,sans-serif}
+  }
+
+  /* cenas (novo-guia.py): base comum; o desenho de cada cena vem do <style> do corpo */
+  .scan [data-at]{opacity:.16;transition:opacity .3s,transform .3s,background .3s,border-color .3s}
+  .scan [data-at].on{opacity:1}
+  .scan .ctl>span{min-width:0}.scan .ctl button{flex:none;min-height:32px}
+  .q-img{margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+  .q-img img{display:block;width:100%;height:100%;object-fit:cover}
+  .cta .btn{text-align:center}.tresv span{color:var(--mut)}.fonte{font-size:.93rem}
+
+/* só as cenas deste guia */
+.paredes{list-style:none;padding:0;margin:18px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.paredes li{background:var(--card);border:1px solid var(--line);border-left:4px solid #ef4444;border-radius:12px;padding:14px 16px;color:var(--mut)}
+.paredes b{display:block;color:var(--txt);margin-bottom:4px}
+.passos>*,.passo,.passo>*,.questao,.questao>*{min-width:0}
+.saida{box-sizing:border-box;background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:14px 16px;overflow-x:auto;font:500 .8rem/1.55 'JetBrains Mono',monospace;white-space:pre;color:var(--txt);margin:12px 0;max-width:100%}
+.citacao{font-size:1.12rem;line-height:1.55;border-left:4px solid var(--amb);padding:4px 0 4px 16px;margin:0 0 12px}
+.q-img{aspect-ratio:3/2;margin:0}
+.largo-q{max-width:560px;margin-top:16px}
+.escada{margin:8px 0 12px;padding-left:22px}.escada li{margin:4px 0}
+.agenda{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.sl{font:600 .72rem Inter,sans-serif;text-align:center;padding:12px 2px;border-radius:8px;border:1px solid var(--line)}
+.sl.ch{background:rgba(16,185,129,.18);border-color:#10b981}
+.sl.vg{background:rgba(239,68,68,.14);border-color:#ef4444;border-style:dashed}
+.cn-l{margin:12px 0 0;font-size:.9rem;color:var(--mut)}
+.cn-v{margin:10px 0 0;font:800 .92rem Sora,sans-serif;padding:8px 12px;border-radius:10px}
+.cn-v.ruim{background:rgba(239,68,68,.16);color:#f87171}
+.cn-v.bom2{background:rgba(16,185,129,.16);color:#34d399}
+.cn-v.depois{background:rgba(250,204,21,.14);color:var(--amb-t)}
+.funil{display:flex;flex-direction:column;align-items:center;gap:6px}
+.fn{margin:0;text-align:center;font-size:.85rem;padding:10px 8px;border-radius:10px;background:rgba(16,185,129,.16);border:1px solid #10b981}
+.fn.f1{width:100%}.fn.f2{width:82%}.fn.f3{width:64%}
+.horas{display:flex;flex-direction:column;gap:10px}
+.hr{margin:0;display:grid;grid-template-columns:130px 1fr 38px;align-items:center;gap:8px;font-size:.82rem}
+.hr i{display:block;height:14px;border-radius:7px;background:var(--amb)}
+.hr b{text-align:right}
+.ciclo{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.cc{margin:0;flex:1 1 90px;font-size:.8rem;text-align:center;padding:10px 6px;border-radius:10px;border:1px solid var(--line);background:var(--card)}
+.seta{color:var(--amb);font-weight:800}
+@media (max-width:640px){.paredes{grid-template-columns:1fr}.hr{grid-template-columns:96px 1fr 34px}}
+</style>
+</head>
+<body>
+<div class="topo"><div class="wrap">
+  <span class="marca">
+    <a class="logo" href="#top">🧭 Consultoria Evolução</a>
+    <span class="sep" aria-hidden="true">|</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <span class="sep" aria-hidden="true">-</span>
+    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+  </span>
+  <nav class="menu" aria-label="Secciones"><a href="#jeitos">4 puertas</a><a href="#importantes">Preguntas</a><a href="#comecar">En la práctica</a><a href="#prova">Medido</a></nav>
+  <span class="lang" aria-label="Idioma"><a href="../">PT</a><a href="../en/">EN</a><a class="on" aria-current="true" href="./">ES</a></span>
+</div></div>
+
+<header class="hero" id="top"><div class="wrap">
+<div class="h-top">
+<h1>
+<span class="marcao"><span class="nm">Consultoria Evolução</span> <span class="esp">el kit para atender clientes con IA enseñando, no construyendo</span></span><span class="vh">: </span>
+<span class="manchete"><span class="l">Deja de hacerlo todo.</span> <span class="l">Vende el diagnóstico.</span> <span class="l">Capacita al equipo.</span></span>
+</h1>
+<p class="lead">Si vendes automatizaciones, terminas haciendo el diagnóstico gratis y dando soporte por las noches. Además, compites con herramientas que cada mes cuestan menos. Con Consultoria Evolução cobras el diagnóstico desde el inicio, entregas el plan en hasta 1 hora y enseñas al equipo del cliente a crear y mantener sus automatizaciones.</p>
+</div>
+<figure class="f2"><img alt="Banner: Vende el diagnóstico. Entrega el plan en hasta 1 hora y enseña al equipo del cliente a mantener sus automatizaciones." height="788" src="../assets/banner-es.jpg" width="1400"/></figure>
+<div class="h-bot">
+<div class="cta">
+<a class="btn" href="#comecar">Copiar la instrucción y empezar</a>
+<a class="btn ghost" href="#jeitos">Ver las 4 puertas</a>
+</div>
+<ul class="fatos">
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Gratis y abierto. Puedes usarlo sin programar. Tu IA ejecuta el kit cuando le das luz verde.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Formulario, paquete, oferta, frases y contrato listos para usar en portugués, inglés y español.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>El kit pasó 29 pruebas el 19 de diciembre de 2026. El paquete de ejemplo cumple 8 de 8 criterios de revisión.</span></li>
+</ul>
+</div>
+<figure class="f1"><img alt="Cuatro puertas de vidrio en fila. La primera está agrietada y se ilumina en rojo. Las otras tres se iluminan en verde." height="733" src="../assets/hero.jpg" width="1100"/></figure>
+</div></header>
+
+<main>
+
+<section id="resumo"><div class="wrap"><div class="col">
+<p class="kicker">En una frase</p>
+<p class="frase"><strong>Quieres trabajar con IA y atender a clientes, sin tener que construirlo todo ni estar de guardia cuando algo falla.</strong> Este kit gratuito incluye cuatro partes:</p>
+<ul class="tres-j">
+<li>el diagnóstico de las 4 puertas, que muestra por dónde debe empezar la empresa;</li>
+<li>el formulario inicial, con la autorización para usar los datos con IA;</li>
+<li>el paquete posterior a la reunión, que prepara la IA y se revisa en 8 puntos;</li>
+<li>la propuesta de 1 página, la calculadora del precio mínimo, las frases listas para usar y el contrato con límites claros.</li>
+</ul>
+<p class="mut">Tú guías la conversación y tomas las decisiones. El kit organiza, revisa y redacta el borrador. El caso de la clínica que aparece en esta guía es ficticio.</p>
+<h2 style="margin-top:44px">Los 4 obstáculos de vender soluciones a medida</h2>
+<ul class="paredes">
+<li><b>El cliente no sabe qué necesita.</b> Pasas horas averiguándolo gratis para intentar "ganar" el proyecto.</li>
+<li><b>Dentro de la empresa todo está desordenado.</b> Las herramientas no se conectan y nadie encuentra la contraseña. Así, 2 horas se vuelven 2 semanas.</li>
+<li><b>La automatización falla.</b> El aviso te llega por correo a las 21 h. Si tienes varios clientes con planes mensuales, te quedas sin fin de semana.</li>
+<li><b>Desarrollar soluciones cuesta menos cada mes.</b> Hoy, con una sola instrucción, la IA hace lo que antes tomaba horas. Ahora compites con la herramienta.</li>
+</ul>
+<h2 style="margin-top:44px">El cambio: diagnosticar y enseñar</h2>
+<p class="sub">Lo que frena el uso de la IA en las empresas es que aún cuesta entender cómo aprovecharla, incluso cuando la tecnología ya está disponible. Algunas piden demasiado ("un ChatGPT solo para nosotros"). Otras piden muy poco porque ni siquiera saben que la IA puede leer correos. La IA cambia rápido. Por eso, cada mes vale más saber entender el negocio, decidir dónde incorporar la IA primero y enseñarle al equipo a usarla.</p>
+<p class="analogia"><b>Como en el día a día:</b> un entrenador personal no levanta las pesas por ti. Evalúa tu condición física, prepara tu rutina, te enseña los movimientos y vuelve cada mes para ajustar el entrenamiento. Ganas fuerza y sigue valiendo la pena contar con su ayuda.</p>
+</div></div></section>
+
+<section id="quem"><div class="wrap">
+<p class="kicker">Para quién</p>
+<h2>Es para ti si…</h2>
+<div class="publicos">
+<article class="pub"><img alt="Escritorio con una laptop que muestra una conversación con IA y un cuaderno con flechas y recuadros" class="quem-img" height="507" loading="lazy" src="../assets/quem-ia.jpg" width="760"/>
+<h3>Ya usas IA todos los días</h3>
+<p>La IA ya forma parte de tu trabajo y tus conocidos te piden ayuda. Quieres convertir esa ayuda en un servicio para clientes, con un inicio y un cierre claros.</p>
+<p class="usa"><b>Usa:</b> las 4 puertas y la oferta de 1 página</p></article>
+<article class="pub"><img alt="Celular lleno de alertas rojas junto a una laptop que muestra un flujo de automatización interrumpido" class="quem-img" height="507" loading="lazy" src="../assets/quem-automacao.jpg" width="760"/>
+<h3>Creas automatizaciones y acabas de guardia</h3>
+<p>Con cada cliente nuevo hay algo más que puede fallar por la noche. Quieres cobrar por enseñar, sin encargarte del mantenimiento.</p>
+<p class="usa"><b>Usa:</b> la respuesta a «¿lo puedes hacer por nosotros?» y el contrato con límites claros</p></article>
+<article class="pub"><img alt="Oferta impresa, bolígrafo y laptop con una agenda organizada en bloques" class="quem-img" height="507" loading="lazy" src="../assets/quem-inicio.jpg" width="760"/>
+<h3>Estás empezando a atender clientes</h3>
+<p>Trabajas por tu cuenta y aún no tienes un método de consultoría. Quieres saber qué hacer desde el primer contacto hasta la entrega del plan y cuánto cobrar como mínimo.</p>
+<p class="usa"><b>Usa:</b> el formulario, el paquete y la calculadora de tarifa mínima</p></article>
+</div>
+</div></section>
+
+<section id="passos"><div class="wrap">
+<figure class="largo topo-sec"><img alt="Banner: Vende el diagnóstico, con seis tarjetas: diagnóstico pagado, las 4 puertas, formulario inicial, paquete en hasta 1 hora, precio mínimo y mejora continua" height="788" loading="lazy" src="../assets/banner-grade-es.jpg" width="1400"/></figure>
+<hr class="risco"/>
+<p class="kicker">Cómo funciona</p>
+<h2>Del clic al paquete en 6 pasos</h2>
+<p class="sub">El diagnóstico es lo que vendes. No es un regalo para ganar el proyecto. El kit ya trae el texto o la plantilla para cada paso.</p>
+<div class="passos">
+<article class="passo">
+<header><span class="n">1</span><h3>La persona paga y elige el horario</h3></header>
+<div class="quem"><span class="tag">Tú</span><p>Publicas la oferta de 1 página. Explica qué es, qué incluye, para quién es, para quién no y cuánto cuesta. Agrega un enlace de pago que lleve directo al calendario. Puedes cambiar la cita con 24 h de aviso y la reunión se graba.</p></div>
+<p class="porque"><span>Por qué</span> La conversación ya es el diagnóstico. Solo ofreces una conversación gratis para proyectos grandes.</p>
+</article>
+<article class="passo">
+<header><span class="n">2</span><h3>El cliente responde el formulario inicial</h3></header>
+<div class="quem"><span class="tag">Tú</span><p>Envías las 7 preguntas: qué vende, qué herramientas ya paga, qué tareas le quitan más tiempo, cómo maneja sus contactos y ventas, qué le preocupa de la IA, qué ha intentado y qué cambiaría en 90 días. También envías la autorización para el uso de sus datos.</p></div>
+<p class="porque"><span>Por qué</span> Llegas a la reunión con lo básico claro y aprovechas el tiempo para hablar de lo que importa.</p>
+</article>
+<article class="passo">
+<header><span class="n">3</span><h3>La IA señala qué falta preguntar</h3></header>
+<div class="quem"><span class="tag ia">La IA</span><p>Lee las respuestas y devuelve dos listas: lo que ya se sabe y lo que falta preguntar en la reunión.</p></div>
+<p class="porque"><span>Por qué</span> La reunión se centra en lo que falta aclarar, sin repetir lo que el cliente ya escribió.</p>
+</article>
+<article class="passo">
+<header><span class="n">4</span><h3>Reunión de unos 90 minutos con las 4 puertas</h3></header>
+<div class="quem"><span class="tag">Tú</span><p>Conversas con el cliente y marcas en cada puerta qué funciona y qué falla. El programa indica cuál es la primera puerta rota.</p></div>
+<p class="porque"><span>Por qué</span> El orden depende de lo que necesita el negocio, más allá de lo que pidió el cliente. A veces la respuesta es «Con un formulario basta».</p>
+</article>
+<article class="passo">
+<header><span class="n">5</span><h3>El paquete queda listo en hasta 1 hora</h3></header>
+<div class="quem"><span class="tag ia">La IA</span><p>Arma el paquete con el formulario y la transcripción. Incluye un resumen, la primera puerta rota, 3 oportunidades, lo que ya funciona, lo que conviene dejar como está, los cálculos con sus supuestos al lado, un plan de 30, 60 y 90 días y el siguiente paso.</p></div>
+<div class="quem"><span class="tag prog">El programa</span><p>Revisa los 8 puntos antes de que envíes el paquete. Este es el resultado real con el ejemplo ficticio (el kit imprime esta revisión en portugués):</p></div>
+<pre class="saida">nota 8/8
+OK    Resumo em 5 linhas do que foi dito
+OK    O primeiro portão quebrado, com a evidência
+OK    As 3 maiores oportunidades, em ordem
+OK    O que já funciona (não mexer)
+OK    O que deixar quieto por enquanto (e por quê)
+OK    Contas de tempo ou dinheiro com as premissas escritas ao lado
+OK    Plano de 30, 60 e 90 dias
+OK    O próximo passo que você oferece (treino, equipe, conselho mensal)</pre>
+<p class="porque"><span>Por qué</span> El cliente paga por lo que se lleva de la reunión: un plan que puede seguir por su cuenta.</p>
+</article>
+<article class="passo">
+<header><span class="n">6</span><h3>Ofreces el siguiente paso</h3></header>
+<div class="quem"><span class="tag">Tú</span><p>Ofreces capacitación 1 a 1, capacitación del equipo o asesoría mensual. Si el cliente no quiere aprender a hacer una implementación compleja, le recomiendas a alguien de confianza que pueda hacerla.</p></div>
+<p class="porque"><span>Por qué</span> Sigues enseñándole al cliente sin convertirte en su soporte técnico.</p>
+</article>
+</div>
+</div></section>
+
+<section id="jeitos"><div class="wrap">
+<p class="kicker">Las 4 puertas</p>
+<h2>Repara la primera puerta rota</h2>
+<p class="sub">Toda empresa pasa por 4 puertas: Atracción, Conversión, Entrega y Retención. El diagnóstico empieza por la primera puerta rota. Las animaciones muestran un ejemplo <b>ficticio</b>: una clínica de fisioterapia que pidió usar IA para las tareas administrativas.</p>
+<div class="jeitos-l">
+<article class="jeito-l">
+<div class="scan" data-cena="4"><div class="ctl"><span>Agenda de la clínica, 1 semana</span><button data-btn="" type="button">Pausar</button></div>
+<div class="agenda">
+<span class="sl ch" data-at="1">ocupado</span><span class="sl ch" data-at="1">ocupado</span><span class="sl vg" data-at="2">libre</span><span class="sl ch" data-at="1">ocupado</span><span class="sl vg" data-at="2">libre</span>
+<span class="sl vg" data-at="2">libre</span><span class="sl ch" data-at="1">ocupado</span><span class="sl vg" data-at="2">libre</span><span class="sl ch" data-at="1">ocupado</span><span class="sl vg" data-at="2">libre</span>
+</div>
+<p class="cn-l" data-at="3">50% de los horarios libres en las últimas 4 semanas</p>
+<p class="cn-v ruim" data-at="4">Atracción: no → primera puerta rota</p>
+</div>
+<div class="jl-txt">
+<p class="num">Puerta 1</p>
+<h3>Atracción</h3>
+<p class="bom">¿Suficientes personas encuentran la empresa?</p>
+<p>Señales de falla: la agenda está medio vacía, llegan pocos contactos por semana o nadie encuentra la empresa en Google o Instagram. En la clínica ficticia, la mitad de la agenda está vacía. Aquí empieza el diagnóstico.</p>
+<p class="analogia">Como en el día a día: de nada sirve arreglar la cocina del restaurante si nadie entra.</p>
+<ul class="chips"><li>contenido</li><li>presencia local</li><li>recomendaciones</li><li>publicidad con límites</li></ul>
+</div>
+</article>
+<article class="jeito-l">
+<div class="scan" data-cena="4"><div class="ctl"><span>Del contacto al tratamiento</span><button data-btn="" type="button">Pausar</button></div>
+<div class="funil">
+<p class="fn f1" data-at="1">Llega un contacto</p>
+<p class="fn f2" data-at="2">Se agenda una evaluación el mismo día</p>
+<p class="fn f3" data-at="3">Contrata y completa el tratamiento</p>
+</div>
+<p class="cn-v bom2" data-at="4">Conversión: sí → dejar como está</p>
+</div>
+<div class="jl-txt">
+<p class="num">Puerta 2</p>
+<h3>Conversión</h3>
+<p class="bom">¿Quienes encuentran la empresa dicen que sí?</p>
+<p>Señales de falla: las cotizaciones tardan días, hay contactos sin respuesta o muchas personas preguntan y pocas compran. En la clínica ficticia, quien llega se queda y completa el tratamiento. Esto se incluye en el paquete como "lo que ya funciona".</p>
+<p class="analogia">Como en el día a día: aunque esté llena, una tienda que tarda 4 días en enviar la cotización pierde la venta frente a la de al lado.</p>
+<ul class="chips"><li>respuesta rápida</li><li>cotización el mismo día</li><li>oferta clara</li><li>seguimiento</li></ul>
+</div>
+</article>
+<article class="jeito-l">
+<div class="scan" data-cena="4"><div class="ctl"><span>Horas semanales de tareas administrativas</span><button data-btn="" type="button">Pausar</button></div>
+<div class="horas">
+<p class="hr" data-at="1"><span>Confirmar citas</span><i style="width:66%"></i><b>6 h</b></p>
+<p class="hr" data-at="2"><span>Cerrar la caja</span><i style="width:33%"></i><b>3 h</b></p>
+</div>
+<p class="cn-l" data-at="3">9 h por semana: eso es lo que el cliente pidió ahorrar</p>
+<p class="cn-v depois" data-at="4">Entrega: sí → queda para después</p>
+</div>
+<div class="jl-txt">
+<p class="num">Puerta 3</p>
+<h3>Entrega</h3>
+<p class="bom">¿La empresa cumple con lo prometido sin sobrecargarse?</p>
+<p>Señales de falla: el dueño vive resolviendo urgencias, hay que rehacer trabajo y las tareas repetitivas se comen la semana. La clínica ficticia pidió IA para esto, pero el problema que le impide ganar más está en otra puerta. Dilo con franqueza. Así generas confianza.</p>
+<p class="analogia">Como en el día a día: un paciente pide algo para el dolor de cabeza y un buen médico le pregunta si duerme bien.</p>
+<ul class="chips"><li>proceso por escrito</li><li>automatización sencilla</li><li>IA para tareas repetitivas</li><li>capacitación del equipo</li></ul>
+</div>
+</article>
+<article class="jeito-l">
+<div class="scan" data-cena="4"><div class="ctl"><span>El ciclo de las recomendaciones</span><button data-btn="" type="button">Pausar</button></div>
+<div class="ciclo">
+<p class="cc" data-at="1">Paciente satisfecho</p><span class="seta" data-at="2">→</span>
+<p class="cc" data-at="2">3ª sesión: mensaje para pedir una recomendación</p><span class="seta" data-at="3">→</span>
+<p class="cc" data-at="3">Nuevo contacto en la agenda</p>
+</div>
+<p class="cn-v ruim" data-at="4">Retención: no → va después de Atracción</p>
+</div>
+<div class="jl-txt">
+<p class="num">Puerta 4</p>
+<h3>Retención</h3>
+<p class="bom">¿Los clientes vuelven, compran de nuevo o recomiendan la empresa?</p>
+<p>Señales de falla: el cliente desaparece tras la primera compra, nadie pide recomendaciones y tampoco hay contacto después de la venta. En la clínica ficticia, nadie pide recomendaciones. Resolverlo también ayuda a la Atracción. Por eso va justo después en el plan.</p>
+<p class="analogia">Como en el día a día: quien corta el pelo y les escribe a sus clientes al mes siguiente llena la agenda sin publicidad.</p>
+<ul class="chips"><li>posventa</li><li>recordatorio para volver</li><li>solicitud de recomendaciones</li><li>recompra</li></ul>
+</div>
+</article>
+</div>
+<p class="sub" style="margin-top:28px">El kit hace el cálculo por ti. Este es el resultado que da con el ejemplo ficticio de la clínica:</p>
+<pre class="saida">1. Atracción   ¿Suficiente gente encuentra la empresa?              no  &lt;-- PRIMERO ROTO
+2. Conversión  ¿Quien los encuentra dice que sí?                    sí
+3. Entrega     ¿La empresa entrega sin ahogarse?                    sí
+4. Retención   ¿Los clientes vuelven, compran de nuevo o recomiendan? no
+
+Empiece por: Atracción — contenido, presencia local, referidos, anuncios con freno.
+Lista de después: Conversión, Entrega, Retención.
+El cliente pidió Entrega, pero la puerta rota viene antes. Dígalo con franqueza: eso genera confianza.</pre>
+<p class="analogia"><b>Dos filtros antes de elegir una herramienta:</b> 1) ¿De verdad hace falta IA para resolverlo? A veces basta con ajustar la oferta, cambiar el precio o responder a quien se puso en contacto. 2) ¿Cómo ayuda a ganar o ahorrar dinero? Explícalo en una frase. Si no puedes, no es una prioridad.</p>
+<div class="tabela-wrap">
+<table class="tabela">
+<thead><tr><th></th><th>Atracción</th><th>Conversión</th><th>Entrega</th><th>Retención</th></tr></thead>
+<tbody>
+<tr><th>La pregunta</th><td>¿Encuentran la empresa?</td><td>¿Quienes la encuentran compran?</td><td>¿Cumple sin sobrecargarse?</td><td>¿Vuelven, compran o recomiendan?</td></tr>
+<tr><th>Señal de falla</th><td>agenda medio vacía</td><td>la cotización tarda días</td><td>trabajo que hay que rehacer, urgencias</td><td>el cliente desaparece tras la compra</td></tr>
+<tr><th>Por dónde empezar</th><td>presencia local, recomendaciones</td><td>respuesta y cotización el mismo día</td><td>proceso por escrito, IA para tareas repetitivas</td><td>posventa, solicitud de recomendaciones</td></tr>
+<tr><th>Clínica ficticia</th><td>no (1.ª puerta rota)</td><td>sí</td><td>sí (lo que pidió el cliente)</td><td>no</td></tr>
+</tbody>
+</table>
+</div>
+</div></section>
+
+<section id="importantes"><div class="wrap">
+<p class="kicker">Preguntas importantes</p>
+<h2>Cinco preguntas antes de atender a tu primer cliente</h2>
+<div class="questao">
+<h3 class="q-tit"><span>1</span>¿Cuánto cobro por el diagnóstico?</h3>
+<p class="sub">El kit calcula tu <b>precio mínimo</b>. Suma lo que quieres ganar y lo que cuesta tu negocio. Divide el total entre las horas que efectivamente trabajas para tus clientes y multiplica el resultado por las horas que lleva un diagnóstico.</p>
+<div class="duas">
+<figure class="q-img"><img alt="Pilas de monedas sobre una línea de luz verde que marca el mínimo" height="507" loading="lazy" src="../assets/q-preco.jpg" width="760"/></figure>
+<div class="bloco">
+<h3>Cómo hacer la cuenta con un ejemplo</h3>
+<p>Si quieres ganar R$ 8.000, tu negocio cuesta R$ 1.500 y dedicas 80 horas al mes a tus clientes, el mínimo es de R$ 118,75 por hora. Un diagnóstico lleva 4 horas entre preparación, reunión, materiales y respuestas. Abajo ves el cálculo tal como lo muestra el kit.</p>
+
+<p class="mut">Haz la cuenta con tus propios números. La salida del kit, abajo, está en portugués. El precio mínimo es el punto de partida. Lo que vendes es el ahorro o el beneficio que el diagnóstico le aporta al cliente.</p>
+</div>
+</div>
+<pre class="saida">renda desejada R$ 8.000,00 + custo do negócio R$ 1.500,00
+÷ 80 horas entregues no mês
+= piso por hora: R$ 118,75
+× 4 h por diagnóstico (preparo + reunião + pacote + respostas)
+= PISO DO DIAGNÓSTICO: R$ 475,00</pre>
+<p class="analogia"><b>Como en el día a día:</b> empieza con un precio que te dé un poco de nervios, pero que puedas decir con seguridad. Haz un buen trabajo, pide un testimonio en el momento y sube el precio. Evita cobrar poco durante mucho tiempo.</p>
+</div>
+<div class="questao">
+<h3 class="q-tit"><span>2</span>¿Y si el cliente pregunta "puedes hacerlo por nosotros"?</h3>
+<p class="sub">Suele pasar al final de una buena reunión. El kit trae una respuesta preparada.</p>
+<div class="duas">
+<figure class="q-img"><img alt="Un manual abierto e iluminado junto a una caja de herramientas cerrada" height="507" loading="lazy" src="../assets/q-constroi.jpg" width="760"/></figure>
+<div class="bloco">
+<p class="citacao">“Puedo construirlo, pero cada vez que algo cambie vas a depender de mí. Prefiero enseñarte a ti y a tu equipo a montarlo y cuidarlo, para que no tengan que esperar a nadie.”</p>
+<p class="mut">El siguiente paso puede ser una capacitación 1 a 1, una capacitación para el equipo, que suele tener más presupuesto, o una asesoría mensual. Los proyectos de implementación grandes se derivan a alguien de confianza.</p>
+</div>
+</div>
+<p class="analogia"><b>Como en el día a día:</b> en la escuela de manejo te enseñan a manejar. Después puedes hacerlo por tu cuenta.</p>
+</div>
+<div class="questao">
+<h3 class="q-tit"><span>3</span>¿Qué diagnóstico vendo?</h3>
+<p class="sub">Hay dos tipos, según el momento del cliente. En ambos, la mitad del valor está en decirle qué <b>no</b> conviene hacer todavía.</p>
+<div class="duas">
+<div class="bloco">
+<h3>De negocio para quien quiere empezar</h3>
+<p>Identifica dónde la IA puede ahorrar tiempo o generar ingresos, por dónde empezar y qué dejar para después. Usa las 4 puertas.</p>
+<p class="mut">"Con un formulario resuelves esto."</p>
+</div>
+<div class="bloco">
+<h3>Del entorno de IA para quien ya tiene algo en marcha</h3>
+<p>Haz un inventario de las instrucciones, las rutinas listas para la IA y las automatizaciones. Revisa qué activa cada rutina, adónde va el resultado, qué permisos tiene y cómo se protege la información. Identifica las fallas y los riesgos. Entrega una lista de correcciones por orden de prioridad.</p>
+<p class="mut">Durante el diagnóstico solo revisas y documentas. Las correcciones se cobran aparte.</p>
+</div>
+</div>
+<figure class="q-img largo-q"><img alt="Dos tablas con sujetapapeles, una con un gráfico y una lupa y otra con un diagrama de bloques conectados, uno de ellos en rojo" height="507" loading="lazy" src="../assets/q-diagnosticos.jpg" width="760"/></figure>
+</div>
+<div class="questao">
+<h3 class="q-tit"><span>4</span>¿Cómo seguir trabajando con el cliente después de la capacitación?</h3>
+<p class="sub">Con un contrato de evolución continua. Cobras por identificar nuevas oportunidades y enseñar al equipo a aprovecharlas.</p>
+<div class="tabela-wrap">
+<table class="tabela">
+<thead><tr><th>Tradicional</th><th>Evolución continua</th></tr></thead>
+<tbody>
+<tr><td>Vende desarrollo</td><td>Vende transformación</td></tr>
+<tr><td>Centraliza el conocimiento</td><td>Comparte el conocimiento</td></tr>
+<tr><td>Hace el trabajo por el cliente</td><td>Capacita al cliente</td></tr>
+<tr><td>Crea dependencia técnica</td><td>Desarrolla autonomía</td></tr>
+<tr><td>Cobra por el mantenimiento</td><td>Cobra por la evolución</td></tr>
+<tr><td>Crece contratando gente</td><td>Crece aprovechando lo que ya aprendió</td></tr>
+<tr><td>Actualiza sistemas</td><td>Capacita a las personas y mejora los procesos</td></tr>
+<tr><td>Resuelve problemas</td><td>Anticipa oportunidades</td></tr>
+</tbody>
+</table>
+</div>
+<div class="duas">
+<div class="bloco">
+<h3>El contrato fija los límites por escrito</h3>
+<ul class="lista sim">
+<li><div><strong>Qué incluye</strong><span>Una reunión mensual de evolución, una revisión del plan, una capacitación breve al incorporar una herramienta y respuestas por escrito en un máximo de 2 días hábiles.</span></div></li>
+</ul>
+<ul class="lista">
+<li><div><strong>Qué queda fuera</strong><span>Guardias de noche y los fines de semana, reparaciones de lo que se implementó sin capacitación, proyectos de implementación grandes y acceso a las contraseñas del cliente.</span></div></li>
+</ul>
+<p class="mut">Sin esos límites, terminas siendo el soporte técnico de las empresas.</p>
+</div>
+<div class="bloco">
+<h3>Aprende una vez y ayuda a muchas empresas</h3>
+<p>En este ejemplo <b>hipotético</b>, dedicas 40 horas a investigar, probar y definir cómo usar una tecnología. Luego inviertes 4 horas en adaptarla a cada una de las 20 empresas del contrato. Por su cuenta, cada empresa dedicaría 44 horas. Lo que aprendes con cada cliente le sirve al siguiente sin exponer los datos de nadie.</p>
+<p class="mut">Haz la cuenta con tus propios números. La salida del kit, abajo, está en portugués. Las cifras son ilustrativas.</p>
+</div>
+</div>
+<div class="duas">
+<figure class="q-img"><img alt="Escalera con cinco peldaños de vidrio iluminados en verde y un robot humanoide con visor negro arriba" height="507" loading="lazy" src="../assets/q-evolucao.jpg" width="760"/></figure>
+<div class="bloco">
+<h3>Los pasos que puede dar tu cliente</h3>
+<ol class="escada">
+<li>usar IA en el día a día</li>
+<li>crear agentes (sistemas de IA que hacen tareas por su cuenta)</li>
+<li>coordinar varios agentes</li>
+<li>operar sistemas autónomos</li>
+<li>usar sistemas que se perfeccionan por sí solos</li>
+</ol>
+<p class="mut">Con cada capacitación, el cliente gana autonomía para hacer el trabajo y se prepara para el siguiente paso. Estos pasos vienen de la guía <a href="https://inematds.github.io/futuro2028/guia/" target="_blank" rel="noopener">Futuro 2028</a>.</p>
+</div>
+</div>
+<p class="analogia"><b>Una frase para el contrato</b> "Mi objetivo es que tu empresa pueda avanzar por su cuenta y que trabajar conmigo siga siendo su mejor inversión para evolucionar."</p>
+</div>
+<div class="questao">
+<h3 class="q-tit"><span>5</span>¿Puedo ingresar los datos del cliente en la IA?</h3>
+<p class="sub">Solo con autorización del cliente. Usa una herramienta con el entrenamiento del modelo desactivado para que el proveedor no use esos datos para entrenarlo. Deja por escrito cómo los usas en tu política de privacidad y en los términos del servicio.</p>
+<div class="duas">
+<figure class="q-img"><img alt="Candado cerrado sobre una laptop que muestra un interruptor apagado y un escudo en la pantalla" height="507" loading="lazy" src="../assets/q-dados.jpg" width="760"/></figure>
+<div class="bloco">
+<h3>Qué incluye el kit</h3>
+<ul class="lista sim">
+<li><div><strong>Una pregunta para pedir autorización en el formulario</strong><span>El cliente responde sí o no antes de la reunión.</span></div></li>
+<li><div><strong>Un modelo de acuerdo</strong><span>Puedes adaptarlo con quien se encarga de los asuntos legales.</span></div></li>
+<li><div><strong>Un control al preparar los materiales</strong><span>Si falta la autorización, la IA se detiene y la pide.</span></div></li>
+</ul>
+<p class="mut">Si el cliente no da permiso, haz el diagnóstico sin procesar sus datos con IA. Mantén siempre fuera de la IA las contraseñas y los datos de pacientes o clientes finales.</p>
+</div>
+</div>
+</div>
+</div></section>
+
+<section id="precisa"><div class="wrap">
+<p class="kicker">Antes de empezar</p>
+<h2>Qué necesitas y qué no promete el kit</h2>
+<div class="duas">
+<div class="bloco">
+<h3>Necesitas</h3>
+<ul class="lista sim">
+<li><div><strong>Una computadora con Python 3.</strong><span>Python es el lenguaje en el que se escribió el kit. Si no lo tienes, tu IA puede instalarlo con tu permiso. Probado en Linux con Python 3.12 el 19 de diciembre de 2026.</span></div></li>
+<li><div><strong>Claude Code o Codex para hacerlo más fácil.</strong><span>Son herramientas de IA que leen archivos y ejecutan programas en tu computadora con tu permiso. Usan tu suscripción. El kit es gratis.</span></div></li>
+<li><div><strong>Un enlace de pago y una agenda en línea.</strong><span>Cualquier servicio sirve. Después de pagar, se puede elegir el horario de inmediato.</span></div></li>
+<li><div><strong>Una empresa que conozcas para practicar.</strong><span>Puede ser la de un amigo.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>El kit no promete</h3>
+<ul class="lista">
+<li><div><strong>Ingresos ni una cantidad de clientes.</strong><span>Las cifras del kit salen de tus propios cálculos o son ejemplos. No son promesas.</span></div></li>
+<li><div><strong>Hacer el diagnóstico por ti.</strong><span>Tú llevas la conversación y aplicas tu criterio. El kit organiza la información, la revisa y redacta el borrador.</span></div></li>
+<li><div><strong>Un precio definitivo.</strong><span>Solo calcula el precio mínimo con tus cifras.</span></div></li>
+<li><div><strong>Sustituir la asesoría legal.</strong><span>El acuerdo sobre el uso de datos y el contrato son plantillas que puedes adaptar.</span></div></li>
+</ul>
+</div>
+</div>
+</div></section>
+
+<section id="comecar"><div class="wrap"><div class="col">
+<p class="kicker">En la práctica</p>
+<h2>Tu semana 1 en 3 tareas</h2>
+<ol class="tres">
+<li><p>Escribe tu oferta de 1 página. El kit trae el modelo de una clínica ficticia. Pídele a la IA que revise si incluye el precio y dice para quién no es la oferta.</p></li>
+<li><p>Crea el enlace de pago que lleva a tu agenda.</p></li>
+<li><p>Practica el método de las 4 puertas en una empresa que conozcas. Para empezar, abre Claude Code o Codex en una carpeta tuya y pega la instrucción de abajo.</p></li>
+</ol>
+<div class="pedido">
+<div class="pedido-barra">
+<p>El texto es para la IA. Basta con copiarlo.</p>
+<button class="btn" id="copiar" type="button">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copiar la instrucción</span></button>
+</div>
+<pre id="pedidoTxt">Lee el repositorio https://github.com/inematds/consultoria-evolucao (el README, el archivo docs/metodo.md y la carpeta ejemplos/clinica). Explícame con palabras sencillas el método de las 4 puertas y para qué sirve el kit. No instales ni cambies nada hasta que te dé permiso. Cuando te dé permiso, descarga el kit en una carpeta mía, ejecuta las pruebas y muéstrame que pasaron. Luego ayúdame paso a paso: 1) calcula mi precio mínimo con mis ingresos, mis costos y las horas que realmente trabajo; 2) ayúdame a escribir mi oferta de 1 página y revísala con el kit; 3) hazme las preguntas para practicar el método de las 4 puertas en una empresa que conozco. Nunca uses datos de un cliente sin su permiso.</pre>
+</div>
+<span aria-live="polite" class="vh" id="aviso" role="status"></span>
+<h3 style="margin-top:32px">Qué incluye el kit</h3>
+<ul class="tres-j">
+<li>el diagnóstico de las 4 puertas, con los 2 filtros que se aplican antes de usar cualquier herramienta;</li>
+<li>el formulario inicial con 7 preguntas y el permiso para usar los datos;</li>
+<li>el modelo del paquete, los pasos para que la IA lo prepare y la lista de 8 puntos para revisarlo;</li>
+<li>la oferta de 1 página, la calculadora del precio mínimo y las frases listas para usar;</li>
+<li>la guía para evaluar cómo se usa la IA en la empresa, el acuerdo sobre el uso de datos y el contrato de mejora continua;</li>
+<li>el caso ficticio completo de la clínica para practicar.</li>
+</ul>
+<div class="cartoes3">
+<div class="bloco"><h3>¿Solo quieres entender el método sin instalar nada?</h3><p class="mut">Lee <a href="https://github.com/inematds/consultoria-evolucao/blob/main/docs/metodo.md" target="_blank" rel="noopener">el método en una página</a> (en portugués).</p></div>
+<div class="bloco"><h3>¿Dónde descargar el kit?</h3><p class="mut">El kit viene en una carpeta de archivos. Puedes descargarlo desde <a href="https://github.com/inematds/consultoria-evolucao" target="_blank" rel="noopener">github.com/inematds/consultoria-evolucao</a>.</p></div>
+<div class="bloco"><h3>¿Tienes perfil técnico?</h3><p class="mut">Los comandos y los archivos están en el <a href="https://github.com/inematds/consultoria-evolucao/blob/main/README.es.md" target="_blank" rel="noopener">README</a>. Para armar el kit desde cero, consulta la <a href="https://github.com/inematds/consultoria-evolucao/blob/main/PLAYBOOK.es.md" target="_blank" rel="noopener">guía de implementación</a>.</p></div>
+</div>
+</div></div></section>
+
+<section id="video" data-gv-secao hidden><div class="wrap">
+<p class="kicker">Videos</p>
+<h2>Mira el proyecto en video</h2>
+
+<!-- VIDEOS:INICIO (gerado por guia-videos; não editar à mão) -->
+
+
+<!-- VIDEOS:FIM -->
+</div></section>
+
+
+
+<section id="prova"><div class="wrap">
+<p class="kicker">Medido</p>
+<h2>Verificado al ejecutar el kit</h2>
+<div class="numeros">
+<div class="numero"><b>29</b><span>pruebas automáticas del kit superadas el 19 de diciembre de 2026: puertas, precio mínimo, formulario, paquete, oferta, frases y evolución.</span></div>
+<div class="numero"><b>8 de 8</b><span>elementos del paquete del ejemplo ficticio aprobados en la revisión del kit el 19 de diciembre de 2026.</span></div>
+<div class="numero"><b>3</b><span>idiomas: las puertas, el formulario y las frases están disponibles en portugués, inglés y español.</span></div>
+</div>
+<p class="sub fonte">Fuente: las pruebas y los comandos del kit, ejecutados el 19 de diciembre de 2026. Las cifras de la clínica son de un ejemplo ficticio. El cálculo de la reutilización es hipotético.</p>
+</div></section>
+
+<section id="perguntas"><div class="wrap"><div class="col">
+<p class="kicker">Preguntas</p>
+<h2>Preguntas antes de empezar</h2>
+<div class="faq">
+<details><summary>¿Necesito saber programar?</summary><p>No. Con tu permiso, tu IA descarga y ejecuta el kit. Hablas con el cliente, tomas las decisiones y revisas el resultado.</p></details>
+<details><summary>¿Necesito ser especialista en IA?</summary><p>Necesitas usar IA en el día a día y entender el negocio del cliente. El diagnóstico te ayuda a ordenar las tareas y decidir cuáles van primero, sin importar cuál sea la herramienta más nueva.</p></details>
+<details><summary>¿Cuánto voy a ganar?</summary><p>El kit no promete ingresos. Usa tus cifras para calcular cuánto deberías cobrar como mínimo y te da un método para entregar un buen trabajo. Lo demás depende de ti y de tus clientes.</p></details>
+<details><summary>¿Funciona con cualquier IA?</summary><p>El kit funciona por sí solo, sin IA. El flujo de trabajo está diseñado para Claude Code. El kit también genera la instrucción para que la pegues en otra IA.</p></details>
+<details><summary>¿Y si el cliente insiste en que yo lo desarrolle?</summary><p>Puedes hacerlo si dejas por escrito el alcance del trabajo en el contrato. Si el desarrollo es complejo y el cliente no quiere aprender a hacerlo, recomiéndale a alguien de confianza que pueda encargarse.</p></details>
+<details><summary>¿Puedo usar el kit con mis clientes?</summary><p>Sí. El kit es abierto (licencia MIT). Puedes adaptar los textos, la oferta y el contrato a tu manera.</p></details>
+</div>
+</div></div></section>
+
+<section class="fecho"><div class="wrap">
+<h2>¿Quieres atender a tus clientes con IA sin estar siempre pendiente?</h2>
+<p>La guía y el kit Consultoria Evolução están gratis en inema.club, directamente en internet.</p>
+<div class="cta"><a class="btn" href="#comecar">Copiar la instrucción y empezar</a></div>
+<p class="tresv"><a href="https://github.com/inematds/consultoria-evolucao/blob/main/docs/metodo.md" target="_blank" rel="noopener">El método en una página</a><a href="https://github.com/inematds/consultoria-evolucao/blob/main/PLAYBOOK.es.md" target="_blank" rel="noopener">Construir desde cero (guía paso a paso)</a><a href="https://github.com/inematds/consultoria-evolucao" target="_blank" rel="noopener">El kit en GitHub</a></p>
+</div></section>
+
+</main>
+
+<footer><div class="wrap">
+  <nav aria-label="Pie de página">
+    <span>Consultoria Evolução · kit de INEMA</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a href="https://github.com/inematds/consultoria-evolucao" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+  <button class="tema" id="tema" type="button">Tema claro</button>
+</div></footer>
+<script>
+var T={"temaClaro": "Tema claro", "temaEscuro": "Tema oscuro", "copiado": "Copiado", "avisoCopiado": "Instrucción copiada.", "selecione": "Selecciona el texto y copia", "pausar": "Pausar", "repetir": "Repetir"};
+(function(){
+  var K='consultoria-evolucao-theme', b=document.body, t=document.getElementById('tema');
+  function rot(){ t.textContent = b.classList.contains('light') ? T.temaEscuro : T.temaClaro; }
+  try{ if(localStorage.getItem(K)==='light') b.classList.add('light'); }catch(e){}
+  rot();
+  t.addEventListener('click',function(){
+    var l=b.classList.toggle('light'); rot();
+    try{ localStorage.setItem(K, l?'light':'dark'); }catch(e){}
+  });
+
+  var bt=document.getElementById('copiar'), lb=document.getElementById('copiarTxt'),
+      tx=document.getElementById('pedidoTxt'), av=document.getElementById('aviso'), orig=lb.textContent, timer;
+  function ok(){ lb.textContent=T.copiado; av.textContent=T.avisoCopiado; clearTimeout(timer);
+    timer=setTimeout(function(){ lb.textContent=orig; av.textContent=''; },2500); }
+  function falhou(){ lb.textContent=T.selecione; var r=document.createRange(); r.selectNodeContents(tx);
+    var s=window.getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function direto(){
+    var a=document.createElement('textarea'); a.value=tx.textContent; a.setAttribute('readonly','');
+    a.style.position='fixed'; a.style.opacity='0'; document.body.appendChild(a); a.select();
+    var feito=false; try{ feito=document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(a); return feito;
+  }
+  bt.addEventListener('click',function(){
+    if(direto()){ ok(); return; }
+    var resolvido=false;
+    function fim(f){ return function(){ if(!resolvido){ resolvido=true; f(); } }; }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      try{ navigator.clipboard.writeText(tx.textContent).then(fim(ok), fim(falhou)); }catch(e){ fim(falhou)(); }
+      setTimeout(fim(falhou),1500);
+    }else{ falhou(); }
+  });
+})();
+
+/* Um loop rAF só, parado fora da tela; movimento reduzido = estado final parado. */
+(function(){
+  var reduz=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches, FIM=3500;
+  var cenas=[].slice.call(document.querySelectorAll('[data-cena]')).map(function(el){
+    var n=+el.getAttribute('data-cena'),passo=+(el.getAttribute('data-ms')||700),btn=el.querySelector('[data-btn]');
+    var s={el:el,passo:passo,total:n*passo+FIM,t:0,vis:false,play:!reduz,btn:btn,its:[].slice.call(el.querySelectorAll('[data-at]'))};
+    btn.onclick=function(){if(s.t>=s.total-1){s.t=0;s.play=true}else s.play=!s.play;btn.textContent=s.play?T.pausar:T.repetir;kick()};
+    if(reduz){s.t=s.total-1;btn.textContent=T.repetir}
+    desenha(s);return s});
+  function desenha(s){var k=Math.floor(s.t/s.passo);s.its.forEach(function(e){var a=+e.getAttribute('data-at');e.classList.toggle('on',k>=a);e.classList.toggle('cur',k===a)})}
+  var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){cenas.forEach(function(s){if(s.el===e.target)s.vis=e.isIntersecting})});kick()},{threshold:.2}):null;
+  cenas.forEach(function(s){if(io)io.observe(s.el);else s.vis=true});
+  var rodando=false,ult=0;
+  function kick(){if(!rodando&&cenas.some(function(s){return s.vis&&s.play})){rodando=true;ult=performance.now();requestAnimationFrame(loop)}}
+  function loop(now){var dt=Math.min(64,now-ult),algum=false;ult=now;cenas.forEach(function(s){if(!s.vis||!s.play)return;algum=true;s.t+=dt;if(s.t>=s.total){if(reduz){s.t=s.total-1;s.play=false;s.btn.textContent=T.repetir}else s.t=0}desenha(s)});if(algum)requestAnimationFrame(loop);else rodando=false}
+  kick();
+})();
+</script>
+</body>
+</html>

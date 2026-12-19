@@ -1,10 +1,12 @@
 # consultoria-evolucao
 
+[![Consultoria Evolução — venda o diagnóstico](guia/assets/banner.jpg)](https://inematds.github.io/consultoria-evolucao/guia/)
+
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## O que é
 
-Kit grátis do INEMA para quem quer ganhar com IA **atendendo clientes**, sem virar a pessoa que constrói tudo e
+Kit grátis do INEMA para quem quer trabalhar com IA **atendendo clientes**, sem virar a pessoa que constrói tudo e
 fica de plantão quando quebra. Você vende o diagnóstico (pago, na entrada), entrega o plano em até 1 hora e ensina
 a equipe do cliente a montar e cuidar. Depois, segue com ele num contrato de evolução contínua. Não precisa
 programar: o kit roda no terminal com Python 3 e traz os textos prontos em português, inglês e espanhol.
@@ -12,6 +14,8 @@ programar: o kit roda no terminal com Python 3 e traz os textos prontos em portu
 ## 📖 Guia de uso
 
 Guia completo (landing + passo a passo): **https://inematds.github.io/consultoria-evolucao/guia/**
+
+Construir do zero, da pasta vazia ao primeiro cliente atendido: [PLAYBOOK.md](PLAYBOOK.md)
 
 ## O processo, do início ao fim
 

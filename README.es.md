@@ -1,0 +1,87 @@
+# consultoria-evolucao
+
+[![Consultoría Evolución — vende el diagnóstico](guia/assets/banner-es.jpg)](https://inematds.github.io/consultoria-evolucao/guia/es/)
+
+**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
+
+## Qué es
+
+Kit gratis de INEMA para quienes quieren trabajar con IA **atendiendo a clientes** sin tener que construirlo todo
+ni estar de guardia cuando algo falla. Cobras el diagnóstico por adelantado. Entregas el plan en una hora como
+máximo y le enseñas al equipo del cliente a implementar y mantener la solución. Después, sigues trabajando con
+el cliente mediante un contrato de evolución continua. No necesitas programar. El kit funciona en la terminal
+con Python 3 e incluye textos listos para usar en portugués, inglés y español.
+
+## 📖 Guía de uso
+
+Guía completa (página de presentación y paso a paso): **https://inematds.github.io/consultoria-evolucao/guia/es/**
+
+Cómo empezar desde cero, de la carpeta vacía al primer cliente atendido: [PLAYBOOK.es.md](PLAYBOOK.es.md)
+
+## El proceso, de principio a fin
+
+| paso | qué hacer | comando | quién |
+|---|---|---|---|
+| 1 | Calcular tu precio mínimo | `python3 -m kit preco --renda 8000 --custo 1500 --horas 80` | 🧠 tú |
+| 2 | Escribir y revisar la oferta de una página | `python3 -m kit oferta minha-oferta.json --conferir` y `--html > oferta.html` | 🧠 tú |
+| 3 | Crear un enlace de pago que lleve a tu agenda | en tu plataforma de pagos y en tu calendario | 🧠 tú |
+| 4 | Enviar el formulario inicial y la autorización de uso de datos | `python3 -m kit entrada` + `docs/termo-consentimento.md` | 🧠 tú |
+| 5 | Detectar qué información falta antes de la reunión | `python3 -m kit entrada --respostas cliente.json` (o `--prompt` para la IA) | ⚙️ kit / 🤖 IA |
+| 6 | Revisar las 4 puertas en una reunión de unos 90 min | `python3 -m kit portoes --atracao não --conversao sim --pedido entrega` | 🧠 tú |
+| 7 | Preparar el paquete en una hora como máximo | skill `skills/pacote-pos-reuniao` en Claude Code, o `python3 -m kit pacote --prompt …` | 🤖 IA |
+| 8 | Revisar el paquete antes de enviarlo | `python3 -m kit pacote --conferir pacote.md` (debe obtener 8/8) | ⚙️ kit |
+| 9 | Responder «¿puedes hacerlo por nosotros?» y ofrecer el siguiente paso | `python3 -m kit resposta constroi` | 🧠 tú |
+| 10 | Definir por escrito el límite del contrato de evolución continua | `python3 -m kit evolucao --contrato` · `docs/contrato-apoio.md` | 🧠 tú |
+
+## Empieza en 1 minuto
+
+```bash
+git clone https://github.com/inematds/consultoria-evolucao && cd consultoria-evolucao
+python3 -m kit portoes exemplos/clinica/portoes.json
+python3 -m unittest discover -s tests      # 29 pruebas
+```
+
+Salida del primer comando (ejemplo ficticio de una clínica que pidió IA para sus tareas administrativas):
+
+```
+1. Atração     Gente suficiente encontra a empresa?                 não  <-- PRIMEIRO QUEBRADO
+2. Conversão   Quem encontra diz sim?                               sim
+3. Entrega     A empresa entrega sem se afogar?                     sim
+4. Retenção    Os clientes voltam, compram de novo ou indicam?      não
+
+Comece por: Atração — conteúdo, presença local, indicação, anúncio com freio.
+O cliente pediu Entrega, mas o portão quebrado vem antes. Diga isso com franqueza: é o que gera confiança.
+```
+
+## Comandos
+
+| comando | qué hace |
+|---|---|
+| `portoes` | diagnostica las 4 puertas (atracción, conversión, entrega y retención). Identifica la primera que falla, qué queda para después y los 2 filtros que debes aplicar antes de elegir una herramienta. `--lingua en/es` |
+| `preco` | calcula el precio mínimo del diagnóstico según tus ingresos, costos y horas reales |
+| `entrada` | genera el formulario inicial (7 preguntas y autorización de uso de datos) en pt/en/es. Con `--respostas`, te dice qué ya sabes y qué falta preguntar |
+| `pacote` | ofrece una plantilla del paquete posterior a la reunión y una instrucción para la IA. También califica de 0 a 8 un paquete listo |
+| `oferta` | revisa la oferta de una página (si incluye el precio y aclara a quién no va dirigida) y genera Markdown o HTML |
+| `resposta` | ofrece frases listas para responder «¿puedes hacerlo por nosotros?» o «¿podemos hablar gratis?», explicar «aquí no hace falta IA» o «primero va la puerta» y cerrar el contrato |
+| `evolucao` | explica el ciclo de evolución continua, lo compara con el modelo tradicional, presenta el contrato de apoyo y calcula el valor de reutilizar el trabajo |
+
+## Contenido
+
+| carpeta | qué contiene |
+|---|---|
+| `kit/` | el programa (Python 3, sin dependencias) |
+| `docs/metodo.md` | el método en una página |
+| `docs/diagnostico-ambiente.md` | guía para diagnosticar una empresa que ya usa IA (solo leer y hacer un mapa de lo que hay) |
+| `docs/termo-consentimento.md` | modelo de autorización para usar los datos del cliente con IA |
+| `docs/contrato-apoio.md` | qué incluye y qué excluye el contrato de evolución |
+| `skills/pacote-pos-reuniao/` | skill de Claude Code que prepara y revisa el paquete |
+| `exemplos/clinica/` | caso ficticio completo (puertas, formulario, oferta y paquete con 8/8) |
+| `PLAYBOOK.es.md` | de la carpeta vacía al primer cliente atendido |
+
+## Precauciones
+
+- Usa datos del cliente con IA solo si te autoriza y la herramienta tiene desactivado el entrenamiento con esos datos.
+- El caso de la clínica es ficticio. Las cifras del kit salen de tus propios cálculos y no prometen ingresos.
+- Los niveles AL1–AL5 de [Futuro 2028](https://inematds.github.io/futuro2028/guia/) (en portugués) describen cómo avanza el cliente desde usar IA hasta tener sistemas que se mantienen solos.
+
+Proyectos y cursos gratuitos: https://inema.club · Licencia MIT.
