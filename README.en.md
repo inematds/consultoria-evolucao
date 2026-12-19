@@ -6,7 +6,7 @@
 
 ## What it is
 
-A free kit from INEMA for people who want to work with AI **by serving clients**. You can do it without building everything yourself or being on call when something breaks. You sell an upfront diagnosis, deliver the plan within an hour, and teach the client’s team how to set up and maintain the system. Then you keep working with them under an ongoing improvement agreement. You don’t need to code. The kit runs in the terminal with Python 3 and includes ready-to-use text in Portuguese, English, and Spanish.
+A free kit from INEMA for people who want to work with AI **by serving clients**. You can do it without building everything yourself or being on call when something breaks. You sell an upfront diagnosis, deliver the plan within an hour, and teach the client’s team how to set up and maintain the system. Then you keep working with them under an ongoing improvement agreement. You don’t need to code. The kit runs in the terminal with Python 3 in Portuguese; the four gates, the intake form and the ready-made replies also come in English and Spanish.
 
 ## 📖 User guide
 

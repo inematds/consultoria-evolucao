@@ -9,7 +9,7 @@
 Kit grátis do INEMA para quem quer trabalhar com IA **atendendo clientes**, sem virar a pessoa que constrói tudo e
 fica de plantão quando quebra. Você vende o diagnóstico (pago, na entrada), entrega o plano em até 1 hora e ensina
 a equipe do cliente a montar e cuidar. Depois, segue com ele num contrato de evolução contínua. Não precisa
-programar: o kit roda no terminal com Python 3 e traz os textos prontos em português, inglês e espanhol.
+programar: o kit roda no terminal com Python 3 em português; os 4 portões, o formulário de entrada e as frases prontas saem também em inglês e espanhol.
 
 ## 📖 Guia de uso
 
