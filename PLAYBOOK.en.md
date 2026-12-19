@@ -26,7 +26,7 @@ oferta.html ──► payment link ──► scheduling ──► form (entrada.
 
 | Item | Version / details |
 |---|---|
-| Python | 3.8 or later, with no extra libraries (tested with 3.12 on Linux, December 19, 2026) |
+| Python | Python 3, with no extra libraries (tested with 3.12.3 on Linux, December 19, 2026) |
 | git | any recent version |
 | Claude Code or Codex | optional, only for putting the package together with AI (uses your subscription) |
 | payment link + online scheduling | any service that takes clients from payment to choosing a time |

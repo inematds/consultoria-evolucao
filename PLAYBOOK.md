@@ -29,7 +29,7 @@ oferta.html ──► link de pagamento ──► agenda ──► formulário (
 
 | item | versão / detalhe |
 |---|---|
-| Python | 3.8 ou mais novo, sem bibliotecas extras (testado com 3.12 em Linux, 19/12/2026) |
+| Python | Python 3, sem bibliotecas extras (testado com 3.12.3 em Linux, 19/12/2026) |
 | git | qualquer versão recente |
 | Claude Code ou Codex | opcional, só para montar o pacote pela IA (usa a sua assinatura) |
 | link de pagamento + agenda online | qualquer serviço que leve do pagamento à escolha do horário |
