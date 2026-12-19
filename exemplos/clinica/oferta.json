@@ -1,0 +1,12 @@
+{
+  "titulo": "Diagnóstico de IA para clínicas: onde a IA ajuda, em que ordem e o que deixar quieto",
+  "duracao_min": 90,
+  "moeda": "R$",
+  "preco": "475",
+  "entrega": ["gravação e transcrição da reunião", "o primeiro portão quebrado da clínica, com a evidência",
+              "as 3 maiores oportunidades, com a conta e as premissas", "plano de 30, 60 e 90 dias",
+              "o que NÃO automatizar agora"],
+  "para_quem": ["clínicas pequenas que já atendem e querem crescer", "donos que querem entender a IA antes de comprar ferramenta"],
+  "nao_para_quem": ["quem quer um sistema pronto entregue sem aprender nada", "quem procura suporte técnico de plantão"],
+  "link_pagamento": "https://exemplo.com/pagar-diagnostico"
+}

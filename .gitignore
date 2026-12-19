@@ -1,0 +1,7 @@
+__pycache__/
+node_modules/
+longrun/
+handoffs/
+.env
+guia/assets/*.codex.log
+logs/
