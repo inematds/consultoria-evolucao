@@ -23,6 +23,8 @@ compares selling software with teaching the team, and lays out the 4-session tea
 
 Full guide (landing page and step-by-step instructions): **https://inematds.github.io/consultoria-evolucao/guia/en/**
 
+🎬 Video: https://www.youtube.com/watch?v=qEPCdOa85k0
+
 Start from scratch, from an empty folder to serving your first client: [PLAYBOOK.en.md](PLAYBOOK.en.md)
 
 ## The process from start to finish

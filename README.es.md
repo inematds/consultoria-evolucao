@@ -28,6 +28,8 @@ entre vender software y enseñar al equipo, y la ruta de 4 encuentros.
 
 Guía completa (página de presentación y paso a paso): **https://inematds.github.io/consultoria-evolucao/guia/es/**
 
+🎬 Vídeo: https://www.youtube.com/watch?v=qEPCdOa85k0
+
 Cómo empezar desde cero, de la carpeta vacía al primer cliente atendido: [PLAYBOOK.es.md](PLAYBOOK.es.md)
 
 ## El proceso, de principio a fin

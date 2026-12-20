@@ -26,6 +26,8 @@ vender software × ensinar a equipe e a trilha de 4 encontros.
 
 Guia completo (landing + passo a passo): **https://inematds.github.io/consultoria-evolucao/guia/**
 
+🎬 Vídeo: https://www.youtube.com/watch?v=qEPCdOa85k0
+
 Construir do zero, da pasta vazia ao primeiro cliente atendido: [PLAYBOOK.md](PLAYBOOK.md)
 
 ## O processo, do início ao fim
