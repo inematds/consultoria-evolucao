@@ -10,7 +10,19 @@ Kit gratis de INEMA para quienes quieren trabajar con IA **atendiendo a clientes
 ni estar de guardia cuando algo falla. Cobras el diagnóstico por adelantado. Entregas el plan en una hora como
 máximo y le enseñas al equipo del cliente a implementar y mantener la solución. Después, sigues trabajando con
 el cliente mediante un contrato de evolución continua. No necesitas programar. El kit funciona en la terminal
-con Python 3 en portugués; las 4 puertas, el formulario de entrada y las frases listas también salen en inglés y español.
+con Python 3 en portugués; las 4 puertas, el formulario de entrada, las frases listas y la ruta del equipo también salen en inglés y español.
+
+## Por qué enseñar al equipo en vez de vender software
+
+Con IA, crear un sistema es más fácil, y copiarlo también: basta con mirar una solución que ya existe y pedirle a la IA
+que haga una igual. Un SaaS o un software hecho a medida para una empresa ya no puede mantener su precio. Lo que nadie
+puede copiar es a quien trabaja en la empresa y conoce al cliente, el flujo de trabajo y las excepciones. Esa persona
+solo necesita aprender a usar IA. Con un agente de terminal (Claude Code o Codex) y los sistemas de agentes, ahora es fácil:
+describe el flujo en español y el agente hace el trabajo.
+
+Por eso tu trabajo consiste en **orientar, dar consultoría y capacitar al equipo**. Atiendes a varias empresas con el mismo
+método, y cada una empieza a aplicar IA en lo que ya conoce. `python3 -m kit equipe --lingua es` muestra los motivos, la comparación
+entre vender software y enseñar al equipo, y la ruta de 4 encuentros.
 
 ## 📖 Guía de uso
 
@@ -32,13 +44,14 @@ Cómo empezar desde cero, de la carpeta vacía al primer cliente atendido: [PLAY
 | 8 | Revisar el paquete antes de enviarlo | `python3 -m kit pacote --conferir pacote.md` (debe obtener 8/8) | ⚙️ kit |
 | 9 | Responder «¿puedes hacerlo por nosotros?» y ofrecer el siguiente paso | `python3 -m kit resposta constroi` | 🧠 tú |
 | 10 | Definir por escrito el límite del contrato de evolución continua | `python3 -m kit evolucao --contrato` · `docs/contrato-apoio.md` | 🧠 tú |
+| 11 | Enseñar al equipo: ruta de 4 encuentros (terminal y agentes) | `python3 -m kit equipe --lingua es` · `python3 -m kit resposta vende_software --lingua es` | 🧠 tú |
 
 ## Empieza en 1 minuto
 
 ```bash
 git clone https://github.com/inematds/consultoria-evolucao && cd consultoria-evolucao
 python3 -m kit portoes exemplos/clinica/portoes.json
-python3 -m unittest discover -s tests      # 29 pruebas
+python3 -m unittest discover -s tests      # 33 pruebas
 ```
 
 Salida del primer comando (ejemplo ficticio de una clínica que pidió IA para sus tareas administrativas):
@@ -64,6 +77,7 @@ O cliente pediu Entrega, mas o portão quebrado vem antes. Diga isso com franque
 | `oferta` | revisa la oferta de una página (si incluye el precio y aclara a quién no va dirigida) y genera Markdown o HTML |
 | `resposta` | ofrece frases listas para responder «¿puedes hacerlo por nosotros?» o «¿podemos hablar gratis?», explicar «aquí no hace falta IA» o «primero va la puerta» y cerrar el contrato |
 | `evolucao` | explica el ciclo de evolución continua, lo compara con el modelo tradicional, presenta el contrato de apoyo y calcula el valor de reutilizar el trabajo |
+| `equipe` | por qué enseñar al equipo en vez de vender software, la comparación y la ruta de 4 encuentros con terminal y agentes; `--lingua en/es` |
 
 ## Contenido
 

@@ -282,6 +282,8 @@
 /* só as cenas deste guia */
 .paredes{list-style:none;padding:0;margin:18px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .paredes li{background:var(--card);border:1px solid var(--line);border-left:4px solid #ef4444;border-radius:12px;padding:14px 16px;color:var(--mut)}
+.paredes.porque li{border-left-color:#22c55e}
+.tabela.curta{min-width:0}.tabela-wrap.curta{background:none}.tabela-wrap.curta::before,.tabela-wrap.curta::after{display:none}
 .paredes b{display:block;color:var(--txt);margin-bottom:4px}
 .passos>*,.passo,.passo>*,.questao,.questao>*{min-width:0}
 .saida{box-sizing:border-box;background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:14px 16px;overflow-x:auto;font:500 .8rem/1.55 'JetBrains Mono',monospace;white-space:pre;color:var(--txt);margin:12px 0;max-width:100%}
@@ -320,7 +322,7 @@
     <span class="sep" aria-hidden="true">-</span>
     <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
   </span>
-  <nav class="menu" aria-label="Seções"><a href="#jeitos">4 portões</a><a href="#importantes">Questões</a><a href="#comecar">Na prática</a><a href="#prova">Medido</a></nav>
+  <nav class="menu" aria-label="Seções"><a href="#equipe">Por que ensinar</a><a href="#jeitos">4 portões</a><a href="#importantes">Questões</a><a href="#comecar">Na prática</a><a href="#prova">Medido</a></nav>
   <span class="lang" aria-label="Idioma"><a class="on" aria-current="true" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
 </div></div>
 
@@ -341,7 +343,7 @@
 <ul class="fatos">
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Grátis e aberto. Não precisa programar: a sua IA roda o kit com o seu sim.</span></li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Formulário, pacote, oferta, frases e contrato prontos. Portões, formulário e frases também em inglês e espanhol.</span></li>
-<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>29 testes do kit passando em 19/12/2026; o pacote do exemplo tira 8 de 8 na conferência.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>33 testes do kit passando em 20/12/2026; o pacote do exemplo tira 8 de 8 na conferência.</span></li>
 </ul>
 </div>
 <figure class="f1"><img alt="Quatro portões de vidro em fila: o primeiro rachado e aceso em vermelho, os outros três em verde" height="733" src="assets/hero.jpg" width="1100"/></figure>
@@ -369,6 +371,39 @@
 <h2 style="margin-top:44px">A troca: diagnóstico e ensino</h2>
 <p class="sub">O que trava a IA nas empresas é falta de entendimento, não de tecnologia. Uns pedem demais ("um ChatGPT só nosso"); outros pedem de menos (não sabem que a IA lê o e-mail). Quem entende o negócio, diz em que ordem a IA entra e ensina a equipe vale mais a cada mês, porque a IA muda rápido.</p>
 <p class="analogia"><b>Como no dia a dia:</b> o personal trainer não levanta o peso por você. Ele avalia, monta o treino, ensina o movimento e volta todo mês para ajustar. Você fica mais forte, e ele continua valendo a pena.</p>
+</div></div></section>
+
+<section id="equipe"><div class="wrap"><div class="col">
+<p class="kicker">Por que ensinar, e não vender software</p>
+<h2>Software qualquer um copia. A equipe que entende o negócio, não.</h2>
+<p class="sub">Com IA, um sistema que levava meses sai em dias, e copiar ficou ainda mais fácil: basta olhar uma solução pronta e pedir à IA uma igual. Um SaaS ou software feito para uma empresa não segura mais o preço. O valor mudou de lugar.</p>
+<ul class="paredes porque">
+<li><b>Criar ficou fácil.</b> O que você vende hoje como produto, o cliente pede amanhã a uma IA.</li>
+<li><b>Copiar ficou fácil.</b> A engenharia reversa virou uma frase: "faça um igual a este".</li>
+<li><b>O que não se copia é quem entende a empresa.</b> Quem está lá dentro conhece o cliente, o fluxo e as exceções.</li>
+<li><b>Essa pessoa só precisa aprender IA.</b> Com um agente de terminal, ela descreve o fluxo em português e o agente faz.</li>
+</ul>
+<div class="tabela-wrap curta">
+<table class="tabela curta">
+<thead><tr><th>Vender software</th><th>Mentorar e treinar a equipe</th></tr></thead>
+<tbody>
+<tr><td>Você entrega um sistema</td><td>Você entrega uma equipe que sabe usar IA</td></tr>
+<tr><td>Qualquer um copia em dias</td><td>Ninguém copia quem conhece o fluxo</td></tr>
+<tr><td>Quebrou, chamam você</td><td>Quebrou, a equipe pede ao agente e resolve</td></tr>
+<tr><td>Cresce com mais horas suas</td><td>Cresce com mais empresas no mesmo método</td></tr>
+<tr><td>Vale menos a cada mês</td><td>Vale mais a cada mês, porque a IA muda e você ensina o novo</td></tr>
+</tbody>
+</table>
+</div>
+<h3 style="margin-top:36px">A trilha da equipe, em 4 encontros</h3>
+<p class="sub">Com quem faz o trabalho na empresa, não com o TI. Você orienta; quem faz é a casa.</p>
+<ol class="tres">
+<li><p><b>Terminal e agente.</b> Instalar um agente de terminal (Claude Code ou Codex) na máquina de quem faz o trabalho e pedir, em português, uma tarefa sobre arquivos reais da empresa.</p></li>
+<li><p><b>O fluxo numa pasta.</b> A pessoa escreve como o processo anda (o que dispara, quem faz, para onde vai, as exceções) num arquivo que o agente lê antes de agir.</p></li>
+<li><p><b>A primeira tarefa da equipe.</b> O agente monta, a pessoa confere com um caso real e decide se fica.</p></li>
+<li><p><b>Cuidar sozinho.</b> Quando algo quebra, a equipe pede ao agente para ler o erro e propor a correção. Você entra só no que combinaram no contrato.</p></li>
+</ol>
+<p class="analogia"><b>Onde está a escala:</b> o mesmo método serve para várias empresas. Cada uma aplica IA no que já entende, e você continua valendo a pena porque a IA muda todo mês. No kit: <code>python3 -m kit equipe</code> e a frase pronta <code>python3 -m kit resposta vende_software</code>.</p>
 </div></div></section>
 
 <section id="quem"><div class="wrap">
@@ -743,6 +778,7 @@ O cliente pediu Entrega, mas o portão quebrado vem antes. Diga isso com franque
 <div class="faq">
 <details><summary>Preciso programar?</summary><p>Não. A sua IA baixa e roda o kit com o seu sim. Você conversa com o cliente, decide e confere.</p></details>
 <details><summary>Preciso ser especialista em IA?</summary><p>Precisa usar IA no dia a dia e entender o negócio do cliente. O diagnóstico é sobre ordem e prioridade, não sobre a ferramenta mais nova.</p></details>
+<details><summary>E se eu montar um SaaS para vender às empresas?</summary><p>Com IA, qualquer solução se cria e se copia em dias, então o preço não se sustenta. O que fica com a empresa, e com você, é a equipe que entende o próprio fluxo usando IA. Por isso o kit trata de mentorar, dar consultoria e treinar.</p></details>
 <details><summary>Quanto eu vou ganhar?</summary><p>O kit não promete renda. Ele calcula o piso do seu preço com os seus números e dá o método para entregar bem. O resto depende de você e dos seus clientes.</p></details>
 <details><summary>Funciona com qualquer IA?</summary><p>O kit roda sozinho, sem IA. A rotina do pacote foi feita para o Claude Code, e o kit também gera o pedido para você colar em outra IA.</p></details>
 <details><summary>E se o cliente insistir que eu construa?</summary><p>Você pode construir, mas com contrato e limite escritos. Se for construção pesada e ele não quer aprender, indique um construtor de confiança.</p></details>

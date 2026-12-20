@@ -282,6 +282,8 @@
 /* só as cenas deste guia */
 .paredes{list-style:none;padding:0;margin:18px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .paredes li{background:var(--card);border:1px solid var(--line);border-left:4px solid #ef4444;border-radius:12px;padding:14px 16px;color:var(--mut)}
+.paredes.porque li{border-left-color:#22c55e}
+.tabela.curta{min-width:0}.tabela-wrap.curta{background:none}.tabela-wrap.curta::before,.tabela-wrap.curta::after{display:none}
 .paredes b{display:block;color:var(--txt);margin-bottom:4px}
 .passos>*,.passo,.passo>*,.questao,.questao>*{min-width:0}
 .saida{box-sizing:border-box;background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:14px 16px;overflow-x:auto;font:500 .8rem/1.55 'JetBrains Mono',monospace;white-space:pre;color:var(--txt);margin:12px 0;max-width:100%}
@@ -320,7 +322,7 @@
     <span class="sep" aria-hidden="true">-</span>
     <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
   </span>
-  <nav class="menu" aria-label="Secciones"><a href="#jeitos">4 puertas</a><a href="#importantes">Preguntas</a><a href="#comecar">En la práctica</a><a href="#prova">Medido</a></nav>
+  <nav class="menu" aria-label="Secciones"><a href="#equipe">Por qué enseñar</a><a href="#jeitos">4 puertas</a><a href="#importantes">Preguntas</a><a href="#comecar">En la práctica</a><a href="#prova">Medido</a></nav>
   <span class="lang" aria-label="Idioma"><a href="../">PT</a><a href="../en/">EN</a><a class="on" aria-current="true" href="./">ES</a></span>
 </div></div>
 
@@ -341,7 +343,7 @@
 <ul class="fatos">
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Gratis y abierto. Puedes usarlo sin programar. Tu IA ejecuta el kit cuando le das luz verde.</span></li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Formulario, paquete, oferta, frases y contrato listos para usar. Las puertas, el formulario y las frases también salen en inglés y español.</span></li>
-<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>El kit pasó 29 pruebas el 19 de diciembre de 2026. El paquete de ejemplo cumple 8 de 8 criterios de revisión.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>El kit pasó 33 pruebas el 20 de diciembre de 2026. El paquete de ejemplo cumple 8 de 8 criterios de revisión.</span></li>
 </ul>
 </div>
 <figure class="f1"><img alt="Cuatro puertas de vidrio en fila. La primera está agrietada y se ilumina en rojo. Las otras tres se iluminan en verde." height="733" src="../assets/hero.jpg" width="1100"/></figure>
@@ -369,6 +371,39 @@
 <h2 style="margin-top:44px">El cambio: diagnosticar y enseñar</h2>
 <p class="sub">Lo que frena el uso de la IA en las empresas es que aún cuesta entender cómo aprovecharla, incluso cuando la tecnología ya está disponible. Algunas piden demasiado ("un ChatGPT solo para nosotros"). Otras piden muy poco porque ni siquiera saben que la IA puede leer correos. La IA cambia rápido. Por eso, cada mes vale más saber entender el negocio, decidir dónde incorporar la IA primero y enseñarle al equipo a usarla.</p>
 <p class="analogia"><b>Como en el día a día:</b> un entrenador personal no levanta las pesas por ti. Evalúa tu condición física, prepara tu rutina, te enseña los movimientos y vuelve cada mes para ajustar el entrenamiento. Ganas fuerza y sigue valiendo la pena contar con su ayuda.</p>
+</div></div></section>
+
+<section id="equipe"><div class="wrap"><div class="col">
+<p class="kicker">Por qué enseñar en vez de vender software</p>
+<h2>Cualquiera puede copiar el software. Al equipo que entiende el negocio, no.</h2>
+<p class="sub">Con IA, un sistema que antes llevaba meses se hace en días, y copiarlo es todavía más fácil: basta con mirar una solución que ya existe y pedirle a la IA que haga una igual. Un SaaS o un software hecho a medida para una empresa ya no puede mantener su precio. El valor ahora está en otro lado.</p>
+<ul class="paredes porque">
+<li><b>Crear es más fácil.</b> Lo que hoy vendes como producto, mañana el cliente se lo pide a una IA.</li>
+<li><b>Copiar es más fácil.</b> La ingeniería inversa se redujo a una frase: "haz uno igual a este".</li>
+<li><b>Lo que no se puede copiar es a quien entiende la empresa.</b> Quien trabaja ahí conoce al cliente, el flujo de trabajo y las excepciones.</li>
+<li><b>Esa persona solo necesita aprender a usar IA.</b> Con un agente de terminal, describe el flujo en español y el agente hace el trabajo.</li>
+</ul>
+<div class="tabela-wrap curta">
+<table class="tabela curta">
+<thead><tr><th>Vender software</th><th>Orientar y capacitar al equipo</th></tr></thead>
+<tbody>
+<tr><td>Entregas un sistema</td><td>Dejas un equipo que sabe usar IA</td></tr>
+<tr><td>Cualquiera lo copia en días</td><td>Nadie puede copiar a quien conoce el flujo</td></tr>
+<tr><td>Si algo falla, te llaman</td><td>Si algo falla, el equipo le pide ayuda al agente y lo resuelve</td></tr>
+<tr><td>Para crecer, tienes que dedicarle más horas</td><td>Para crecer, aplicas el mismo método en más empresas</td></tr>
+<tr><td>Vale menos cada mes</td><td>Vale más cada mes, porque la IA cambia y tú enseñas las novedades</td></tr>
+</tbody>
+</table>
+</div>
+<h3 style="margin-top:36px">La ruta del equipo, en 4 encuentros</h3>
+<p class="sub">Trabajas con quienes hacen el trabajo en la empresa, en vez de con el área de TI. Tú orientas y el equipo interno se encarga de hacerlo.</p>
+<ol class="tres">
+<li><p><b>Terminal y agente.</b> Instalar un agente de terminal (Claude Code o Codex) en la computadora de quien hace el trabajo y pedirle, en español, que realice una tarea con archivos reales de la empresa.</p></li>
+<li><p><b>El flujo en una carpeta.</b> La persona describe cómo funciona el proceso (qué lo inicia, quién se encarga, a dónde pasa y cuáles son las excepciones) en un archivo que el agente lee antes de actuar.</p></li>
+<li><p><b>La primera tarea del equipo.</b> El agente prepara la solución, la persona la verifica con un caso real y decide si la adopta.</p></li>
+<li><p><b>Mantenerlo por su cuenta.</b> Cuando algo falla, el equipo le pide al agente que lea el error y proponga una corrección. Tú intervienes solo en lo que acordaron en el contrato.</p></li>
+</ol>
+<p class="analogia"><b>Cómo puedes crecer:</b> el mismo método sirve para varias empresas. Cada una aplica IA en lo que ya conoce, y tu trabajo sigue teniendo valor porque la IA cambia cada mes. En el kit: <code>python3 -m kit equipe --lingua es</code> y la respuesta lista para usar <code>python3 -m kit resposta vende_software --lingua es</code>.</p>
 </div></div></section>
 
 <section id="quem"><div class="wrap">
@@ -746,6 +781,7 @@ El cliente pidió Entrega, pero la puerta rota viene antes. Dígalo con franquez
 <div class="faq">
 <details><summary>¿Necesito saber programar?</summary><p>No. Con tu permiso, tu IA descarga y ejecuta el kit. Hablas con el cliente, tomas las decisiones y revisas el resultado.</p></details>
 <details><summary>¿Necesito ser especialista en IA?</summary><p>Necesitas usar IA en el día a día y entender el negocio del cliente. El diagnóstico te ayuda a ordenar las tareas y decidir cuáles van primero, sin importar cuál sea la herramienta más nueva.</p></details>
+<details><summary>¿Y si creo un SaaS para venderlo a las empresas?</summary><p>Con IA, cualquier solución se puede crear y copiar en días, así que su precio no se sostiene. Lo que sigue teniendo valor para la empresa y para ti es que el equipo conozca su propio flujo de trabajo y sepa usar IA. Por eso el kit se centra en orientar, dar consultoría y capacitar.</p></details>
 <details><summary>¿Cuánto voy a ganar?</summary><p>El kit no promete ingresos. Usa tus cifras para calcular cuánto deberías cobrar como mínimo y te da un método para entregar un buen trabajo. Lo demás depende de ti y de tus clientes.</p></details>
 <details><summary>¿Funciona con cualquier IA?</summary><p>El kit funciona por sí solo, sin IA. El flujo de trabajo está diseñado para Claude Code. El kit también genera la instrucción para que la pegues en otra IA.</p></details>
 <details><summary>¿Y si el cliente insiste en que yo lo desarrolle?</summary><p>Puedes hacerlo si dejas por escrito el alcance del trabajo en el contrato. Si el desarrollo es complejo y el cliente no quiere aprender a hacerlo, recomiéndale a alguien de confianza que pueda encargarse.</p></details>

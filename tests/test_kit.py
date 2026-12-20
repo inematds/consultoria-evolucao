@@ -7,7 +7,7 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(RAIZ))
 
-from kit import entrada, evolucao, oferta, pacote, portoes, preco  # noqa: E402
+from kit import entrada, equipe, evolucao, oferta, pacote, portoes, preco  # noqa: E402
 from kit.respostas import RESPOSTAS  # noqa: E402
 
 
@@ -165,6 +165,27 @@ class Evolucao(unittest.TestCase):
     def test_cli_reuso(self):
         p = cli("evolucao", "--reuso", "40", "20", "4")
         self.assertIn("7,3×", p.stdout)
+
+
+class Equipe(unittest.TestCase):
+    def test_tres_linguas_mesmo_tamanho(self):
+        for d in (equipe.POR_QUE, equipe.COMPARA, equipe.TRILHA):
+            self.assertEqual({len(d[L]) for L in ("pt", "en", "es")}, {len(d["pt"])})
+        self.assertEqual(len(equipe.TRILHA["pt"]), 4)
+
+    def test_trilha_fala_de_terminal_e_agente(self):
+        t = equipe.formatar("pt")
+        self.assertIn("Claude Code ou Codex", t)
+        self.assertIn("engenharia reversa", t)
+
+    def test_cli(self):
+        p = cli("equipe", "--lingua", "en")
+        self.assertEqual(p.returncode, 0)
+        self.assertIn("THE TEAM TRACK", p.stdout)
+
+    def test_resposta_vende_software(self):
+        p = cli("resposta", "vende_software")
+        self.assertIn("ninguém copia", p.stdout)
 
 
 class SemFonte(unittest.TestCase):

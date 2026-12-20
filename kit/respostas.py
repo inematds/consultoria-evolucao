@@ -33,6 +33,14 @@ RESPOSTAS = {
                   "en": "We can tidy up the admin, but saving two hours won't fill the calendar. Let's put it on the later list and start by bringing people through the door.",
                   "es": "Podemos ordenar la administración, pero ahorrar dos horas no llena la agenda. Pongámoslo en la lista de después y empecemos trayendo gente por la puerta."},
     },
+    "vende_software": {
+        "quando": {"pt": "\"Por que você não vende um sistema pronto para nós?\"",
+                   "en": "\"Why don't you just sell us a ready-made system?\"",
+                   "es": "\"¿Por qué no nos vendes un sistema listo?\""},
+        "frase": {"pt": "Hoje um sistema se faz e se copia em poucos dias com IA. O que ninguém copia é a sua equipe, que conhece o seu cliente e o seu fluxo, sabendo usar IA. É isso que eu deixo na sua empresa.",
+                  "en": "Today a system can be built and copied in a few days with AI. What nobody can copy is your team, who know your customers and your workflow, knowing how to use AI. That's what I leave in your company.",
+                  "es": "Hoy un sistema se hace y se copia en pocos días con IA. Lo que nadie copia es tu equipo, que conoce a tu cliente y tu flujo, sabiendo usar IA. Eso es lo que dejo en tu empresa."},
+    },
     "evolucao": {
         "quando": {"pt": "Fechando o contrato de apoio contínuo.",
                    "en": "Closing the ongoing support contract.",

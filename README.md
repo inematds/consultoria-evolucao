@@ -9,7 +9,18 @@
 Kit grátis do INEMA para quem quer trabalhar com IA **atendendo clientes**, sem virar a pessoa que constrói tudo e
 fica de plantão quando quebra. Você vende o diagnóstico (pago, na entrada), entrega o plano em até 1 hora e ensina
 a equipe do cliente a montar e cuidar. Depois, segue com ele num contrato de evolução contínua. Não precisa
-programar: o kit roda no terminal com Python 3 em português; os 4 portões, o formulário de entrada e as frases prontas saem também em inglês e espanhol.
+programar: o kit roda no terminal com Python 3 em português; os 4 portões, o formulário de entrada, as frases prontas e a trilha da equipe saem também em inglês e espanhol.
+
+## Por que ensinar a equipe, e não vender software
+
+Com IA, criar um sistema ficou fácil, e copiar também: basta olhar uma solução pronta e pedir à IA uma igual. Um SaaS
+ou software feito para uma empresa não segura mais o preço. O que ninguém copia é quem está dentro da empresa e
+entende o cliente, o fluxo e as exceções. Essa pessoa só precisa aprender IA, e com um agente de terminal (Claude
+Code ou Codex) e os sistemas de agentes isso ficou fácil: ela descreve o fluxo em português e o agente faz.
+
+Por isso o seu trabalho é **mentorar, dar consultoria e treinar a equipe**. Você atende várias empresas com o mesmo
+método, e cada uma passa a aplicar IA no que já entende. `python3 -m kit equipe` mostra os motivos, a comparação
+vender software × ensinar a equipe e a trilha de 4 encontros.
 
 ## 📖 Guia de uso
 
@@ -31,13 +42,14 @@ Construir do zero, da pasta vazia ao primeiro cliente atendido: [PLAYBOOK.md](PL
 | 8 | Conferir o pacote antes de enviar | `python3 -m kit pacote --conferir pacote.md` (precisa 8/8) | ⚙️ kit |
 | 9 | Responder "constrói para nós?" e oferecer o próximo passo | `python3 -m kit resposta constroi` | 🧠 você |
 | 10 | Contrato de evolução contínua com limite escrito | `python3 -m kit evolucao --contrato` · `docs/contrato-apoio.md` | 🧠 você |
+| 11 | Ensinar a equipe: trilha de 4 encontros (terminal e agentes) | `python3 -m kit equipe` · `python3 -m kit resposta vende_software` | 🧠 você |
 
 ## Começar em 1 minuto
 
 ```bash
 git clone https://github.com/inematds/consultoria-evolucao && cd consultoria-evolucao
 python3 -m kit portoes exemplos/clinica/portoes.json
-python3 -m unittest discover -s tests      # 29 testes
+python3 -m unittest discover -s tests      # 33 testes
 ```
 
 Saída do primeiro comando (exemplo fictício de uma clínica que pediu IA para o administrativo):
@@ -61,8 +73,9 @@ O cliente pediu Entrega, mas o portão quebrado vem antes. Diga isso com franque
 | `entrada` | formulário de entrada (7 perguntas + autorização de dados) em pt/en/es; com `--respostas`, o que já se sabe e o que perguntar |
 | `pacote` | modelo do pacote pós-reunião, prompt para a IA e nota 0–8 de um pacote pronto |
 | `oferta` | confere a oferta de 1 página (preço na página, para quem não é) e gera Markdown ou HTML |
-| `resposta` | frases prontas: "constrói para nós?", "conversa grátis?", "aqui não precisa de IA", "o portão vem antes", fecho do contrato |
+| `resposta` | frases prontas: "constrói para nós?", "conversa grátis?", "aqui não precisa de IA", "o portão vem antes", "por que não vende um sistema pronto?", fecho do contrato |
 | `evolucao` | o ciclo de evolução contínua, tradicional × evolução, o contrato de apoio e a conta do reuso |
+| `equipe` | por que ensinar a equipe e não vender software, a comparação e a trilha de 4 encontros com terminal e agentes; `--lingua en/es` |
 
 ## Conteúdo
 

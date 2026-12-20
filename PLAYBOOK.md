@@ -43,11 +43,11 @@ empresa da IA de usar os dados para treinar o modelo).
 ```
 ~/consultoria/
 ├── consultoria-evolucao/          # o kit (clonado no passo 1)
-│   ├── kit/                       # o programa: portoes, preco, entrada, pacote, oferta, resposta, evolucao
+│   ├── kit/                       # o programa: portoes, preco, entrada, pacote, oferta, resposta, evolucao, equipe
 │   ├── docs/                      # método, diagnóstico de ambiente, termo de dados, contrato de apoio
 │   ├── skills/pacote-pos-reuniao/ # rotina do Claude Code que monta e confere o pacote
 │   ├── exemplos/clinica/          # caso fictício completo, para treinar
-│   └── tests/                     # 29 testes
+│   └── tests/                     # 33 testes
 ├── minha-oferta.json              # a sua oferta (passo 3)
 ├── oferta.html                    # a página da oferta, gerada pelo kit (passo 3)
 └── clientes/
@@ -68,7 +68,7 @@ mkdir -p ~/consultoria && cd ~/consultoria
 git clone https://github.com/inematds/consultoria-evolucao
 cd consultoria-evolucao && python3 -m unittest discover -s tests
 ```
-- **Conferência:** `python3 -m unittest discover -s tests` → `Ran 29 tests … OK`.
+- **Conferência:** `python3 -m unittest discover -s tests` → `Ran 33 tests … OK`.
 
 ### Passo 2 — Calcular o piso do seu preço
 - **Objetivo:** saber o mínimo que um diagnóstico precisa cobrar com os SEUS números.
@@ -178,6 +178,18 @@ python3 -m kit evolucao --reuso 40 20 4     # exemplo hipotético: troque pelos 
 ```
 Use `docs/contrato-apoio.md` como base. Sem limite escrito, você vira o suporte técnico das empresas.
 - **Conferência:** `python3 -m kit evolucao --contrato` → `O contrato de apoio INCLUI:` … `NÃO INCLUI (escreva no contrato):`.
+
+### Passo 11 — Ensinar a equipe: a trilha de 4 encontros
+- **Quem faz:** 🧠 você, com quem faz o trabalho na empresa (não com o TI).
+```bash
+python3 -m kit equipe                      # por que não vender software, software × equipe e a trilha
+python3 -m kit resposta vende_software     # a frase para "por que você não vende um sistema pronto?"
+```
+Software hoje se faz e se copia em dias com IA; o que ninguém copia é a equipe que conhece o fluxo sabendo usar IA.
+Nos 4 encontros, a pessoa instala um agente de terminal (Claude Code ou Codex), escreve o fluxo num arquivo que o
+agente lê, faz a primeira tarefa conferindo num caso real e aprende a pedir ao agente que leia o erro quando algo quebra.
+Você atende várias empresas com o mesmo método: é aí que está a escala.
+- **Conferência:** `python3 -m kit equipe` → `TRILHA DA EQUIPE (4 encontros)` com 4 itens, o 1º citando `Claude Code ou Codex`.
 
 ## 5. Agendamento e monitoramento
 

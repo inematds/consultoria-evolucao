@@ -7,13 +7,14 @@
   oferta     confere a oferta de 1 página (JSON) e gera a página em Markdown ou HTML
   resposta   respostas prontas ("constrói para nós?", "conversa grátis?", ...)
   evolucao   o ciclo de evolução contínua, tradicional × evolução, o contrato de apoio e a conta do reuso
+  equipe     por que ensinar a equipe e não vender software, e a trilha de 4 encontros (terminal e agentes)
 """
 import argparse
 import json
 import sys
 from pathlib import Path
 
-from . import LINGUAS, VERSAO, entrada, evolucao, oferta, pacote, portoes, preco
+from . import LINGUAS, VERSAO, entrada, equipe, evolucao, oferta, pacote, portoes, preco
 from .respostas import RESPOSTAS
 
 
@@ -101,6 +102,10 @@ def cmd_oferta(a):
             print("oferta ok")
         sys.exit(0 if r["ok"] else 1)
     print(oferta.pagina_html(o) if a.html else oferta.markdown(o))
+
+
+def cmd_equipe(a):
+    print(equipe.formatar(a.lingua))
 
 
 def cmd_resposta(a):
@@ -196,6 +201,10 @@ def main(argv=None):
     s.add_argument("--contrato", action="store_true")
     s.add_argument("--reuso", nargs=3, type=float, metavar=("HORAS_ESTUDO", "EMPRESAS", "HORAS_ADAPTACAO"))
     s.set_defaults(f=cmd_evolucao)
+
+    s = sub.add_parser("equipe", help="ensinar a equipe, não vender software")
+    s.add_argument("--lingua", choices=LINGUAS, default="pt")
+    s.set_defaults(f=cmd_equipe)
 
     a = ap.parse_args(argv)
     a.f(a)

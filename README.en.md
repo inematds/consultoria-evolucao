@@ -6,7 +6,18 @@
 
 ## What it is
 
-A free kit from INEMA for people who want to work with AI **by serving clients**. You can do it without building everything yourself or being on call when something breaks. You sell an upfront diagnosis, deliver the plan within an hour, and teach the client’s team how to set up and maintain the system. Then you keep working with them under an ongoing improvement agreement. You don’t need to code. The kit runs in the terminal with Python 3 in Portuguese; the four gates, the intake form and the ready-made replies also come in English and Spanish.
+A free kit from INEMA for people who want to work with AI **by serving clients**. You can do it without building everything yourself or being on call when something breaks. You sell an upfront diagnosis, deliver the plan within an hour, and teach the client’s team how to set up and maintain the system. Then you keep working with them under an ongoing improvement agreement. You don’t need to code. The kit runs in the terminal with Python 3 in Portuguese; the four gates, the intake form, the ready-made replies and the team track also come in English and Spanish.
+
+## Why teach the team instead of selling software
+
+With AI, it's easy to build or copy a system: show AI an existing solution and ask it to make one just like it. A SaaS
+product or custom software can no longer command the same price. The people no one can copy are the ones inside the company who
+understand the customer, the workflow, and the exceptions. All they need to learn is how to use AI, and agent systems make that easy. With a terminal agent (Claude
+Code or Codex), they describe the workflow in plain language and the agent does the work.
+
+That's why your job is to **mentor, consult, and train the team**. You work with multiple companies using the same
+method, and each company starts applying AI to work it already understands. `python3 -m kit equipe --lingua en` explains why,
+compares selling software with teaching the team, and lays out the 4-session team track.
 
 ## 📖 User guide
 
@@ -28,13 +39,14 @@ Start from scratch, from an empty folder to serving your first client: [PLAYBOOK
 | 8 | Check the package before sending it | `python3 -m kit pacote --conferir pacote.md` (must score 8/8) | ⚙️ Kit |
 | 9 | Answer “Can you build it for us?” and offer the next step | `python3 -m kit resposta constroi` | 🧠 You |
 | 10 | Put the scope limits in writing in the ongoing improvement agreement | `python3 -m kit evolucao --contrato` · `docs/contrato-apoio.md` | 🧠 You |
+| 11 | Teach the team: a 4-session team track (the terminal and agents) | `python3 -m kit equipe --lingua en` · `python3 -m kit resposta vende_software --lingua en` | 🧠 you |
 
 ## Get started in one minute
 
 ```bash
 git clone https://github.com/inematds/consultoria-evolucao && cd consultoria-evolucao
 python3 -m kit portoes exemplos/clinica/portoes.json
-python3 -m unittest discover -s tests      # 29 tests
+python3 -m unittest discover -s tests      # 33 tests
 ```
 
 Output from the first kit command (a fictional clinic that asked for AI to help with administrative work):
@@ -60,6 +72,7 @@ O cliente pediu Entrega, mas o portão quebrado vem antes. Diga isso com franque
 | `oferta` | Checks the one-page offer, including whether it shows the price and says who it’s unsuitable for. Generates Markdown or HTML. |
 | `resposta` | Gives you ready-to-use replies to “Can you build it for us?” and “Can we talk for free?” It also helps you explain when AI is unnecessary, explain why the gate comes first, and close the deal. |
 | `evolucao` | Explains the ongoing improvement cycle, compares it with traditional consulting, and covers the support agreement and how to calculate the value of reuse. |
+| `equipe` | why to teach the team instead of selling software, how the two compare, and the 4-session team track on the terminal and agents; `--lingua en/es` |
 
 ## Contents
 

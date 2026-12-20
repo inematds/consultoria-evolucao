@@ -282,6 +282,8 @@
 /* só as cenas deste guia */
 .paredes{list-style:none;padding:0;margin:18px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .paredes li{background:var(--card);border:1px solid var(--line);border-left:4px solid #ef4444;border-radius:12px;padding:14px 16px;color:var(--mut)}
+.paredes.porque li{border-left-color:#22c55e}
+.tabela.curta{min-width:0}.tabela-wrap.curta{background:none}.tabela-wrap.curta::before,.tabela-wrap.curta::after{display:none}
 .paredes b{display:block;color:var(--txt);margin-bottom:4px}
 .passos>*,.passo,.passo>*,.questao,.questao>*{min-width:0}
 .saida{box-sizing:border-box;background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:14px 16px;overflow-x:auto;font:500 .8rem/1.55 'JetBrains Mono',monospace;white-space:pre;color:var(--txt);margin:12px 0;max-width:100%}
@@ -320,7 +322,7 @@
     <span class="sep" aria-hidden="true">-</span>
     <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
   </span>
-  <nav class="menu" aria-label="Sections"><a href="#jeitos">4 gates</a><a href="#importantes">Questions</a><a href="#comecar">In practice</a><a href="#prova">Measured</a></nav>
+  <nav class="menu" aria-label="Sections"><a href="#equipe">Why teach</a><a href="#jeitos">4 gates</a><a href="#importantes">Questions</a><a href="#comecar">In practice</a><a href="#prova">Measured</a></nav>
   <span class="lang" aria-label="Language"><a href="../">PT</a><a class="on" aria-current="true" href="./">EN</a><a href="../es/">ES</a></span>
 </div></div>
 
@@ -341,7 +343,7 @@
 <ul class="fatos">
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Free and open. No coding needed. Your AI runs the kit with your approval.</span></li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>A ready-to-use form, package, offer, talking points, and contract. The gates, form, and talking points also come in English and Spanish.</span></li>
-<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>All 29 kit tests passed on December 19, 2026. The sample package scored 8 out of 8 in the review.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>All 33 kit tests passed on December 20, 2026. The sample package scored 8 out of 8 in the review.</span></li>
 </ul>
 </div>
 <figure class="f1"><img alt="Four glass gates in a row: the first is cracked and lit red, and the other three are lit green" height="733" src="../assets/hero.jpg" width="1100"/></figure>
@@ -369,6 +371,39 @@
 <h2 style="margin-top:44px">A different approach: diagnosis and teaching</h2>
 <p class="sub">Businesses get stuck because they don't know what AI can do. Some ask for too much ("a ChatGPT of our own"). Others ask for too little because they don't realize AI can read email. AI changes fast, so it becomes more valuable every month to understand the business, recommend where to use AI first, and teach the team how to use it.</p>
 <p class="analogia"><b>Like in everyday life:</b> a personal trainer doesn't lift the weights for you. They assess your fitness, plan your workouts, show you how to do the exercises, and check in every month to adjust the plan. You get stronger, and their help keeps paying off.</p>
+</div></div></section>
+
+<section id="equipe"><div class="wrap"><div class="col">
+<p class="kicker">Why teach instead of selling software</p>
+<h2>Anyone can copy software. Nobody can copy a team that understands the business.</h2>
+<p class="sub">With AI, you can build a system in days that used to take months. Copying is even easier: show AI an existing solution and ask it to make one just like it. A SaaS product or custom software can no longer command the same price. The value has shifted.</p>
+<ul class="paredes porque">
+<li><b>Building is easy now.</b> What you sell as a product today, your client can ask AI to build tomorrow.</li>
+<li><b>Copying is easy now.</b> Reverse engineering comes down to one sentence: "make one just like this."</li>
+<li><b>The people who understand the business are irreplaceable.</b> The people who work there know the customer, the workflow, and the exceptions.</li>
+<li><b>All they need to learn is how to use AI.</b> With a terminal agent, they describe the workflow in plain language and the agent does the work.</li>
+</ul>
+<div class="tabela-wrap curta">
+<table class="tabela curta">
+<thead><tr><th>Selling software</th><th>Mentoring and training the team</th></tr></thead>
+<tbody>
+<tr><td>You deliver a system</td><td>You build a team that knows how to use AI</td></tr>
+<tr><td>Anyone can copy it in days</td><td>No one can copy the people who know the workflow</td></tr>
+<tr><td>When it breaks, they call you</td><td>When it breaks, the team asks the agent for help and fixes it</td></tr>
+<tr><td>Growing takes more of your time</td><td>You grow by teaching the same method to more companies</td></tr>
+<tr><td>It's worth less every month</td><td>It's worth more every month because AI changes and you teach what's new</td></tr>
+</tbody>
+</table>
+</div>
+<h3 style="margin-top:36px">The team track in 4 sessions</h3>
+<p class="sub">Work directly with the people who do the job, outside of IT. You guide them as they do the work themselves.</p>
+<ol class="tres">
+<li><p><b>The terminal and the agent.</b> Install a terminal agent (Claude Code or Codex) on the computer of the person who does the work, and ask it in plain language to complete a task using real company files.</p></li>
+<li><p><b>The workflow in a folder.</b> The person documents how the process works (what triggers it, who does it, where the work goes, and what the exceptions are) in a file the agent reads before it acts.</p></li>
+<li><p><b>The team's first task.</b> The agent puts it together, and the person checks the result against a real case and decides whether to keep it.</p></li>
+<li><p><b>Handling issues on their own.</b> When something breaks, the team asks the agent to read the error and propose a fix. You step in only for work covered by your contract.</p></li>
+</ol>
+<p class="analogia"><b>How it scales:</b> the same method works for multiple companies. Each company applies AI to work it already understands, and your guidance stays valuable because AI changes every month. In the kit: <code>python3 -m kit equipe --lingua en</code> and the ready-to-use reply <code>python3 -m kit resposta vende_software --lingua en</code>.</p>
 </div></div></section>
 
 <section id="quem"><div class="wrap">
@@ -746,6 +781,7 @@ The client asked for Delivery, but the broken gate comes first. Say it plainly: 
 <div class="faq">
 <details><summary>Do I need to know how to code?</summary><p>No. Your AI downloads and runs the kit with your approval. You talk with the client, make decisions, and check the results.</p></details>
 <details><summary>Do I need to be an AI expert?</summary><p>You need to use AI regularly and understand your client’s business. The diagnosis helps you decide what to tackle first, regardless of which tools are new.</p></details>
+<details><summary>What if I build a SaaS product to sell to companies?</summary><p>With AI, people can build and copy any solution in days, which makes the price hard to sustain. The lasting value for both you and the company is a team that understands its own workflow and knows how to use AI. That's why the kit focuses on mentoring, consulting, and training.</p></details>
 <details><summary>How much will I earn?</summary><p>The kit makes no promises about income. It uses your numbers to calculate the minimum you should charge and shows you how to do the work well. The rest depends on you and your clients.</p></details>
 <details><summary>Does it work with any AI?</summary><p>The kit can run on its own without AI. The included workflow was designed for Claude Code. The kit also generates the prompt so you can paste it into another AI tool.</p></details>
 <details><summary>What if the client insists I build it?</summary><p>You can build it if you put the agreement and scope in writing. If it’s a big build and the client doesn’t want to learn how to do it, refer them to someone you trust who can build it.</p></details>

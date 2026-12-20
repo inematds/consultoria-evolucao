@@ -39,11 +39,11 @@ Solo puedes usar los datos del cliente en una IA con su autorización y con el e
 ```
 ~/consultoria/
 ├── consultoria-evolucao/          # el kit (clonado en el paso 1)
-│   ├── kit/                       # el programa: portoes, preco, entrada, pacote, oferta, resposta, evolucao
+│   ├── kit/                       # el programa: portoes, preco, entrada, pacote, oferta, resposta, evolucao, equipe
 │   ├── docs/                      # método, diagnóstico del entorno, consentimiento para el uso de datos, contrato de apoyo
 │   ├── skills/pacote-pos-reuniao/ # rutina de Claude Code que prepara y verifica el paquete
 │   ├── exemplos/clinica/          # caso ficticio completo para practicar
-│   └── tests/                     # 29 pruebas
+│   └── tests/                     # 33 pruebas
 ├── minha-oferta.json              # tu oferta (paso 3)
 ├── oferta.html                    # la página de la oferta, generada por el kit (paso 3)
 └── clientes/
@@ -64,7 +64,7 @@ mkdir -p ~/consultoria && cd ~/consultoria
 git clone https://github.com/inematds/consultoria-evolucao
 cd consultoria-evolucao && python3 -m unittest discover -s tests
 ```
-- **Verificación.** `python3 -m unittest discover -s tests` → `Ran 29 tests … OK`.
+- **Verificación.** `python3 -m unittest discover -s tests` → `Ran 33 tests … OK`.
 
 ### Paso 2 — Calcular tu precio mínimo
 - **Objetivo.** Saber cuánto debes cobrar como mínimo por un diagnóstico con TUS números.
@@ -169,6 +169,18 @@ python3 -m kit evolucao --reuso 40 20 4     # ejemplo hipotético: usa tus propi
 ```
 Usa `docs/contrato-apoio.md` (en portugués) como base. Sin un límite por escrito, terminas haciendo de soporte técnico para las empresas.
 - **Verificación.** `python3 -m kit evolucao --contrato` → `O contrato de apoio INCLUI:` … `NÃO INCLUI (escreva no contrato):`.
+
+### Paso 11 — Enseñar al equipo: la ruta de 4 encuentros
+- **Quién lo hace:** 🧠 tú, con quienes hacen el trabajo en la empresa (en vez de con el área de TI).
+```bash
+python3 -m kit equipe --lingua es          # por qué no vender software, software × equipo y la ruta
+python3 -m kit resposta vende_software     # la respuesta a "¿por qué no vendes un sistema listo para usar?"
+```
+Hoy, con IA, el software se crea y se copia en días; lo que nadie puede copiar es a un equipo que conoce su flujo de trabajo y sabe usar IA.
+En los 4 encuentros, la persona instala un agente de terminal (Claude Code o Codex), describe el flujo en un archivo que
+el agente lee, realiza la primera tarea y comprueba el resultado con un caso real. También aprende a pedirle al agente que lea el error cuando algo falla.
+Puedes atender a más empresas aplicando el mismo método.
+- **Verificación:** `python3 -m kit equipe --lingua es` → `LA RUTA DEL EQUIPO (4 encuentros)` con 4 puntos, el primero de los cuales menciona `Claude Code o Codex`.
 
 ## 5. Agenda y seguimiento
 
