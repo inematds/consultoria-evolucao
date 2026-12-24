@@ -33,6 +33,28 @@ Guía completa (página de presentación y paso a paso): **https://inematds.gith
 
 Cómo empezar desde cero, de la carpeta vacía al primer cliente atendido: [PLAYBOOK.es.md](PLAYBOOK.es.md)
 
+## Qué incluye el kit
+
+Este kit te ayuda a atender a empresas con IA: vendes el diagnóstico, entregas un plan claro y enseñas al equipo a hacerse cargo, sin tener que estar de guardia cuando algo falla. Para eso, recibes lo siguiente:
+
+**Las partes principales**
+
+- **[Diagnóstico de las 4 puertas](kit/portoes.py)**: muestra cuál es la primera puerta rota de la empresa: Atracción, Conversión, Entrega o Retención. Tú respondes sí o no.
+- **[Formulario inicial](kit/entrada.py)**: incluye 7 preguntas para el cliente y la autorización para usar sus datos con IA. Después señala qué preguntas quedaron sin respuesta, cuáles se respondieron de forma vaga y qué falta preguntar.
+- **[Paquete posterior a la reunión](kit/pacote.py)**: incluye la plantilla del plan para el cliente y la instrucción lista para usar con tu IA. Luego verifica que el paquete incluya las 8 partes.
+- **[Rutina para Claude Code (en portugués)](skills/pacote-pos-reuniao/SKILL.md)**: guía a la IA para que arme el paquete con el formulario y la transcripción, compruebe la calificación y espere tu autorización antes de enviar cualquier cosa.
+- **[Calculadora del precio mínimo](kit/preco.py)**: calcula cuánto debes cobrar como mínimo por un diagnóstico según lo que quieres ganar, tus costos y tus horas de trabajo.
+- **[Oferta de 1 página](kit/oferta.py)**: verifica que tu oferta indique el precio, para quién es y para quién no, y genera la página con el botón de pago.
+- **[Frases listas para usar](kit/respostas.py)**: incluye 6 respuestas para momentos difíciles, por ejemplo, cuando te preguntan «¿Lo puedes hacer por nosotros?». Están en portugués, inglés y español.
+- **[Plan para capacitar al equipo](kit/equipe.py)**: explica por qué conviene enseñar en vez de vender software y describe 4 sesiones para que el equipo aprenda a usar IA.
+
+**Qué más incluye**
+
+- **[Mejora continua y límites del soporte](kit/evolucao.py)**: enumera los pasos que siguen al diagnóstico y detalla qué incluir y qué dejar fuera del contrato para que no tengas que estar de guardia.
+- **[Plantillas y guías para adaptar](docs)**: reúne el documento de autorización para usar los datos con IA, la lista de lo que cubre el contrato de soporte, el resumen del método y la guía para quienes ya usan IA.
+- **[Ejemplo de la clínica](exemplos/clinica)**: muestra un caso ficticio completo para practicar: el formulario, las 4 puertas, la oferta y el paquete con una calificación de 8 de 8.
+- **[Playbook](PLAYBOOK.es.md)**: te guía en 11 pasos desde una carpeta vacía hasta atender a tu primer cliente y te indica qué hacer si algo sale mal.
+
 ## El proceso, de principio a fin
 
 | paso | qué hacer | comando | quién |

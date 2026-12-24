@@ -28,6 +28,28 @@ Full guide (landing page and step-by-step instructions): **https://inematds.gith
 
 Start from scratch, from an empty folder to serving your first client: [PLAYBOOK.en.md](PLAYBOOK.en.md)
 
+## What’s in the kit
+
+This kit helps you work with businesses on AI by selling the diagnosis, delivering a clear plan, and teaching the team to handle things themselves, without having to be on call when something breaks. Here’s what you get:
+
+**The main pieces**
+
+- **[4-gate diagnosis](kit/portoes.py)**: shows you the first broken gate in the business: Reach, Conversion, Delivery, or Return. You answer yes or no for each gate.
+- **[Intake form](kit/entrada.py)**: gives the client 7 questions and asks for permission to use their data with AI, then flags missing or vague answers and suggests what to ask next.
+- **[Post-meeting package](kit/pacote.py)**: gives you a template for the client’s plan and a ready-to-use prompt for your AI, then checks the package against all 8 criteria.
+- **[Claude Code workflow (in Portuguese)](skills/pacote-pos-reuniao/SKILL.md)**: guides the AI through assembling the package from the intake form and transcript and checking its score, with you in charge of sending it.
+- **[Minimum price calculator](kit/preco.py)**: calculates the minimum you should charge for a diagnosis based on your income goal, costs, and available hours.
+- **[1-page offer](kit/oferta.py)**: checks that your offer spells out the price, who it fits, and who should skip it, then generates the page with a payment button.
+- **[Ready-to-use phrases](kit/respostas.py)**: gives you 6 replies for tricky moments, like when a client asks, "Can you build it for us?" The replies come in Portuguese, English, and Spanish.
+- **[Team training plan](kit/equipe.py)**: explains why teaching is an alternative to selling software and outlines 4 sessions to help the team learn to use AI.
+
+**What else is included**
+
+- **[Ongoing improvement and support limits](kit/evolucao.py)**: lays out the steps after the diagnosis and what to include or leave out of the contract so you don’t end up on call.
+- **[Templates and scripts you can adapt](docs)**: brings together the data permission form, a checklist of what the support contract covers, a quick guide to the method, and a script for clients who already use AI.
+- **[Clinic example](exemplos/clinica)**: gives you a complete fictional case to practice with, including the intake form, the 4 gates, the 1-page offer, and a post-meeting package that scores 8 out of 8.
+- **[Playbook](PLAYBOOK.en.md)**: takes you from an empty folder to serving your first client in 11 steps, with guidance on what to do when things go wrong.
+
 ## The process from start to finish
 
 | Step | What to do | Command | Who |

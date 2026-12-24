@@ -31,6 +31,28 @@ Guia completo (landing + passo a passo): **https://inematds.github.io/consultori
 
 Construir do zero, da pasta vazia ao primeiro cliente atendido: [PLAYBOOK.md](PLAYBOOK.md)
 
+## O que vem no kit
+
+Este kit serve para você atender empresas com IA vendendo o diagnóstico, entregando um plano claro e ensinando a equipe a cuidar, sem ficar de plantão quando algo quebra. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Diagnóstico dos 4 portões](kit/portoes.py)**: mostra o primeiro ponto quebrado da empresa: atração, conversão, entrega ou retenção. Você responde sim ou não.
+- **[Formulário de entrada](kit/entrada.py)**: traz 7 perguntas para o cliente e a autorização de dados; depois aponta respostas vazias ou vagas e o que perguntar.
+- **[Pacote pós-reunião](kit/pacote.py)**: dá o modelo do plano para o cliente e o pedido pronto para a sua IA; depois confere se as 8 partes estão lá.
+- **[Rotina para o Claude Code](skills/pacote-pos-reuniao/SKILL.md)**: orienta a IA a montar o pacote com o formulário e a transcrição, conferir a nota e não enviar nada sozinha.
+- **[Calculadora do piso do preço](kit/preco.py)**: calcula o mínimo a cobrar por um diagnóstico, com a sua renda desejada, os seus custos e as suas horas.
+- **[Oferta de 1 página](kit/oferta.py)**: confere se a sua oferta tem preço, para quem é e para quem não é, e gera a página com o botão de pagamento.
+- **[Frases prontas](kit/respostas.py)**: traz 6 respostas para momentos difíceis, como "constrói para nós?", em português, inglês e espanhol.
+- **[Trilha para ensinar a equipe](kit/equipe.py)**: mostra por que ensinar em vez de vender software e descreve 4 encontros para a equipe aprender a usar IA.
+
+**O que vem junto**
+
+- **[Evolução contínua e limites do apoio](kit/evolucao.py)**: lista as etapas depois do diagnóstico e o que incluir ou deixar fora do contrato, para você não virar plantão.
+- **[Modelos e roteiros para adaptar](docs)**: reúne o termo de uso de dados, a lista do que o contrato de apoio cobre, o método resumido e o roteiro para quem já usa IA.
+- **[Exemplo da clínica](exemplos/clinica)**: mostra um caso fictício completo para treinar: formulário, portões, oferta e pacote com nota 8 de 8.
+- **[Playbook](PLAYBOOK.md)**: ensina o caminho da pasta vazia ao primeiro cliente atendido, em 11 passos, com o que fazer quando der errado.
+
 ## O processo, do início ao fim
 
 | passo | o quê | comando | quem |
