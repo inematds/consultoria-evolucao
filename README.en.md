@@ -28,6 +28,14 @@ Full guide (landing page and step-by-step instructions): **https://inematds.gith
 
 Start from scratch, from an empty folder to serving your first client: [PLAYBOOK.en.md](PLAYBOOK.en.md)
 
+## How much it costs
+
+The guide and the kit are free, and the kit's programs don't charge for use. For the AI to write the draft, you use your Claude Code or Codex subscription. The payment link and the scheduling tool are services you choose, and they may charge a fee: check the price on the official website.
+
+- **🧠 AI:** Rewrites the offer, points out gaps in the intake form, and puts together the post-meeting package. It's optional and uses your plan's limit.
+- **⚙️ Software, no AI:** The minimum price, the 4 gates, the intake form, the ready-to-use phrases, and the package score all run on your computer with Python 3, without using any AI.
+- **🔌 External service:** The kit doesn't call any API. The payment link and the online scheduling tool are separate services that you choose, and they may charge a fee.
+
 ## What’s in the kit
 
 This kit helps you work with businesses on AI by selling the diagnosis, delivering a clear plan, and teaching the team to handle things themselves, without having to be on call when something breaks. Here’s what you get:

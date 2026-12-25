@@ -31,6 +31,14 @@ Guia completo (landing + passo a passo): **https://inematds.github.io/consultori
 
 Construir do zero, da pasta vazia ao primeiro cliente atendido: [PLAYBOOK.md](PLAYBOOK.md)
 
+## Quanto custa
+
+O guia e o kit são gratuitos e os programas dele não cobram por uso. Para a IA escrever o rascunho, você usa a sua assinatura do Claude Code ou Codex. O link de pagamento e a agenda são serviços que você escolhe e podem ter taxa: confira o preço no site oficial.
+
+- **🧠 IA:** Reescreve a oferta, aponta lacunas do formulário e monta o pacote pós-reunião. É opcional e gasta o limite do seu plano.
+- **⚙️ Programa, sem IA:** Piso do preço, 4 portões, formulário, frases prontas e nota do pacote rodam no seu computador com Python 3, sem gastar IA.
+- **🔌 Serviço externo:** O kit não chama nenhuma API. O pagamento e a agenda online são serviços à parte, escolhidos por você, e podem cobrar taxa.
+
 ## O que vem no kit
 
 Este kit serve para você atender empresas com IA vendendo o diagnóstico, entregando um plano claro e ensinando a equipe a cuidar, sem ficar de plantão quando algo quebra. Para isso, você recebe:

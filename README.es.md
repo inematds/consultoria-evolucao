@@ -33,6 +33,14 @@ Guía completa (página de presentación y paso a paso): **https://inematds.gith
 
 Cómo empezar desde cero, de la carpeta vacía al primer cliente atendido: [PLAYBOOK.es.md](PLAYBOOK.es.md)
 
+## Cuánto cuesta
+
+La guía y el kit son gratuitos y sus programas no cobran por uso. Para que la IA redacte el borrador, usas tu suscripción de Claude Code o Codex. El enlace de pago y la agenda son servicios que tú eliges y pueden tener comisión: revisa el precio en el sitio oficial.
+
+- **🧠 IA:** Reescribe la propuesta, señala los vacíos del formulario y prepara el paquete posterior a la reunión. Es opcional y consume el límite de tu plan.
+- **⚙️ Programa, sin IA:** El precio mínimo, las 4 puertas, el formulario, las frases listas para usar y la calificación del paquete se ejecutan en tu computadora con Python 3, sin gastar IA.
+- **🔌 Servicio externo:** El kit no llama a ninguna API. El pago y la agenda en línea son servicios aparte, elegidos por ti, y pueden cobrar comisión.
+
 ## Qué incluye el kit
 
 Este kit te ayuda a atender a empresas con IA: vendes el diagnóstico, entregas un plan claro y enseñas al equipo a hacerse cargo, sin tener que estar de guardia cuando algo falla. Para eso, recibes lo siguiente:
